@@ -181,9 +181,39 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="sec-head">
       <h2>Selected work</h2>
-      <p>Case studies built end to end on data I can share: Python and SQL for the analysis, a star schema and DAX for Power BI, and a short memo for the people who decide.</p>
+      <p>Case studies built end to end on data I can share, two on real public data and two on synthetic data: Python and SQL for the analysis, DAX for Power BI, and a short memo for the people who decide.</p>
     </div>
     <div class="cards">
+      <article class="card">
+        <div class="shot"><img src="assets/retail-revenue-bridge.png" alt="Customer revenue bridge: flat year-on-year sales hiding 2.12 million pounds of decline from existing customers, offset by new customers" loading="lazy"></div>
+        <div class="card-body">
+          <span class="kind">Customer retention · real public data, 1M transactions</span>
+          <h3>Sales held flat. Existing customers cut £2.1M.</h3>
+          <p class="q">A UK online retailer's flat year hid a slow fade in its best accounts. I traced it, then built and backtested an early warning for it.</p>
+          <ul class="finds">
+            <li><b>−38%</b><span>Orders from customers who cut back; order size fell only 7%</span></li>
+            <li><b>41% vs 19%</b><span>Flagged customers who then stopped buying, vs everyone else</span></li>
+            <li><b>£581K</b><span>Spent last year by the 169 high-value customers on today's call list</span></li>
+          </ul>
+          <div class="tags"><span>Python</span><span>SQL</span><span>Customer analytics</span><span>Backtesting</span><span>Power BI</span></div>
+          <div class="card-links"><a href="https://github.com/maazbinsalman/customer-retention-early-warning">View the code and report</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="shot"><img src="assets/usda-rule-failures.png" alt="Foods failing each validation rule, split into explained and unexplained: 197 of 13,225 foods fail, 26 look like real errors" loading="lazy"></div>
+        <div class="card-body">
+          <span class="kind">Data quality · real public data, USDA</span>
+          <h3>Can you trust USDA's calorie numbers?</h3>
+          <p class="q">I checked 13,225 foods against eight rules every food should pass, traced every failure, and tested how apps use the data.</p>
+          <ul class="finds">
+            <li><b>26 of 197</b><span>Rule failures with no known reason: likely real errors</span></li>
+            <li><b>1 in 9</b><span>Foods more than 10% off when calories are rebuilt with 4&#8209;9&#8209;4</span></li>
+            <li><b>35 vs 43</b><span>Calories for the same raw kale in two USDA databases</span></li>
+          </ul>
+          <div class="tags"><span>Python</span><span>SQL</span><span>Validation rules</span><span>Power BI</span></div>
+          <div class="card-links"><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">View the code and report</a></div>
+        </div>
+      </article>
       <article class="card">
         <div class="shot"><img src="assets/ridgeway-margin-bridge.png" alt="Gross profit bridge from 2024 to 2025: revenue growth of 4.7 million dollars outweighed by 3.5 million of payroll and 3.2 million of subcontractor increases" loading="lazy"></div>
         <div class="card-body">
@@ -329,6 +359,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<footer><div class="wrap"><span>Maaz Bin Salman · Lahore, Pakistan</span><span>Case studies use synthetic data. No employer or client data is shown.</span></div></footer>
+<footer><div class="wrap"><span>Maaz Bin Salman · Lahore, Pakistan</span><span>Case studies use public or synthetic data. No employer or client data is shown.</span></div></footer>
 </body>
 </html>

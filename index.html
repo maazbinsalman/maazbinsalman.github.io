@@ -72,6 +72,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .sec-head p{color:var(--soft);font-size:17px}
 .work{background:var(--band)}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.cards.one{grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.cards.one .card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.cards.one .shot{aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line);display:flex;align-items:center}.cards.one .shot img{height:auto;object-fit:contain}}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .shot{background:#fff;border-bottom:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top left}
@@ -128,6 +130,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <a class="brand" href="#top">Maaz Bin Salman</a>
     <div class="links">
+      <a href="#work">Work</a>
       <a href="#approach">Approach</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
@@ -142,7 +145,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <h1>I build reporting people can trust.</h1>
         <p class="lede"><strong>Senior Data Analyst and Power BI Reporting Lead.</strong> Four years of SQL and Power BI reporting for US and UK organisations in wholesale, healthcare finance and healthcare quality reporting. Microsoft certified in Fabric analytics and data engineering.</p>
         <div class="cta">
-          <a class="btn main" href="#approach">How I work</a>
+          <a class="btn main" href="#work">See the work</a>
           <a class="btn" href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn</a>
           <a class="btn" href="https://github.com/maazbinsalman">GitHub</a>
         </div>
@@ -173,6 +176,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
   </div>
 </header>
+
+<section class="band work" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Selected work</h2>
+      <p>Case studies built end to end on data I can share: Python and SQL for the analysis, a star schema and DAX for Power BI, and a short memo for the people who decide.</p>
+    </div>
+    <div class="cards one">
+      <article class="card">
+        <div class="shot"><img src="assets/ridgeway-margin-bridge.png" alt="Gross profit bridge from 2024 to 2025: revenue growth of 4.7 million dollars outweighed by 3.5 million of payroll and 3.2 million of subcontractor increases" loading="lazy"></div>
+        <div class="card-body">
+          <span class="kind">Margin audit · fictional company, synthetic data</span>
+          <h3>Revenue up 13%. Margin down 10 points.</h3>
+          <p class="q">An engineering consultancy grew in 2025, and its project reports said margin was rising. Costed properly, it fell from 42% to 32%. I found out why.</p>
+          <ul class="finds">
+            <li><b>73→62%</b><span>Utilization, after hiring ran ahead of the work</span></li>
+            <li><b>$4.6M</b><span>Paid to an agency while staff had 128,000 unbilled hours</span></li>
+            <li><b>55 of 77</b><span>Advisory and Environmental fixed-fee jobs over budget</span></li>
+          </ul>
+          <div class="tags"><span>Python</span><span>pandas</span><span>SQL</span><span>Power BI</span><span>DAX</span></div>
+          <div class="card-links"><a href="https://github.com/maazbinsalman/services-margin-audit">View the code and report</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
 <section class="band" id="approach">
   <div class="wrap">
@@ -285,6 +314,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<footer><div class="wrap"><span>Maaz Bin Salman · Lahore, Pakistan</span><span>No employer or client data is shown on this site.</span></div></footer>
+<footer><div class="wrap"><span>Maaz Bin Salman · Lahore, Pakistan</span><span>Case studies use synthetic data. No employer or client data is shown.</span></div></footer>
 </body>
 </html>

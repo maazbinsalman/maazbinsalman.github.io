@@ -76,7 +76,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 @media (min-width:900px){.cards.one .card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.cards.one .shot{aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line);display:flex;align-items:center}.cards.one .shot img{height:auto;object-fit:contain}}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .shot{background:#fff;border-bottom:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.shot img{width:100%;height:100%;object-fit:contain;object-position:center;padding:10px}
 .card-body{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}
 .kind{font-size:14px;color:var(--soft)}
 .q{font-size:17px}
@@ -183,7 +183,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <h2>Selected work</h2>
       <p>Case studies built end to end on data I can share: Python and SQL for the analysis, a star schema and DAX for Power BI, and a short memo for the people who decide.</p>
     </div>
-    <div class="cards one">
+    <div class="cards">
       <article class="card">
         <div class="shot"><img src="assets/ridgeway-margin-bridge.png" alt="Gross profit bridge from 2024 to 2025: revenue growth of 4.7 million dollars outweighed by 3.5 million of payroll and 3.2 million of subcontractor increases" loading="lazy"></div>
         <div class="card-body">
@@ -197,6 +197,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </ul>
           <div class="tags"><span>Python</span><span>pandas</span><span>SQL</span><span>Power BI</span><span>DAX</span></div>
           <div class="card-links"><a href="https://github.com/maazbinsalman/services-margin-audit">View the code and report</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="shot"><img src="assets/harlow-generic-funnel.png" alt="Brand share of each funnel step on generic searches: impressions and clicks unchanged, cart adds down from 11.0% to 7.8% and purchases down from 12.1% to 7.9% after the price rise" loading="lazy"></div>
+        <div class="card-body">
+          <span class="kind">E-commerce analytics · fictional brand, synthetic data</span>
+          <h3>A $5 price rise, and ads that paid for sales already won.</h3>
+          <p class="q">A coffee-gear brand on Amazon raised its kettle price and trusted a 9x ad return. I tested both decisions with search, ad and sales data.</p>
+          <ul class="finds">
+            <li><b>12.1→7.9%</b><span>Share of generic-search purchases after the price rise</span></li>
+            <li><b>9.3x→1.8x</b><span>Branded ad return, once a four-week pause showed what was extra</span></li>
+            <li><b>$32K</b><span>A year gained from repricing the kettle and cutting branded ads</span></li>
+          </ul>
+          <div class="tags"><span>Python</span><span>SQL</span><span>Regression</span><span>Power BI</span><span>DAX</span></div>
+          <div class="card-links"><a href="https://github.com/maazbinsalman/ecommerce-search-ads-pricing">View the code and report</a></div>
         </div>
       </article>
     </div>

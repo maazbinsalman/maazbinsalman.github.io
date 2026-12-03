@@ -3,362 +3,236 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maaz Bin Salman</title>
-<meta name="description" content="Maaz Bin Salman, Senior Data Analyst &amp; Power BI Reporting Lead. SQL, Power BI, DAX, Python, Microsoft Fabric and Snowflake. Reporting people can trust.">
-<meta property="og:title" content="Maaz Bin Salman | Senior Data Analyst, Power BI">
-<meta property="og:description" content="Reporting people can trust. SQL, Power BI, Python, Microsoft Fabric. DP-600 and DP-700 certified.">
+<title>Maaz Bin Salman · Data Analyst</title>
+<meta name="description" content="Maaz Bin Salman, Senior Data Analyst in Lahore. SQL and Power BI reporting for companies in the US and UK. Projects and case studies.">
+<meta property="og:title" content="Maaz Bin Salman · Data Analyst">
+<meta property="og:description" content="SQL, Power BI and Python. Projects and case studies.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://maazbinsalman.github.io/">
+<meta property="og:image" content="https://maazbinsalman.github.io/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232F5D50'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' fill='%23FAF7F2' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a senior analyst's portfolio, calm and exact
-   IDEA the reconciliation report an analyst signs off: every number checked against its source
-   PICTURE a refresh check panel, report value against source value, row by row, all matching
-   COLOUR white ground, ink, ultramarine accent, a quiet green for matches; deep navy at night
-   TYPE Spectral 500/600 for titles, Inter for text and figures
-   LAYOUT laptop: title and figures left, check panel right; phone: title, panel, figures */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--soft:light-dark(#57534e,#a9a8b8);--line:light-dark(#e4e2df,#262838);--panel:light-dark(#f6f6fb,#151726);--accent:light-dark(#1d2bd8,#8a94ff);--ok:light-dark(#137a43,#5fd39a);--band:light-dark(#f3f4fe,#121427)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+:root{--paper:#faf7f2;--ink:#1f1d1a;--muted:#6b655c;--line:#e7e1d6;--soft:#f2ede4;--green:#2f5d50;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-a{color:var(--accent)}
-img{max-width:100%;display:block}
-h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h1{font-size:clamp(36px,5vw,52px)}
-h2{font-size:clamp(28px,3.4vw,38px)}
-h3{font-size:22px;font-weight:500}
-p{margin:0}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
-.brand{font-family:Spectral,Georgia,serif;font-size:21px;font-weight:600;color:var(--ink);text-decoration:none}
-.links{display:flex;gap:4px;flex-wrap:wrap}
-.links a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
-.links a:hover,.links a:focus-visible{background:var(--panel)}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
-.lede{font-size:18px;color:var(--soft);margin-top:20px;max-width:34em}
-.lede strong{color:var(--ink);font-weight:500}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:500;text-decoration:none;border:1px solid var(--line);color:var(--ink)}
-.btn.main{background:var(--accent);border-color:var(--accent);color:light-dark(#fff,#0d0e18)}
-.btn:hover{border-color:var(--accent)}
-.btn:focus-visible,.links a:focus-visible,.card a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.check{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px}
-.check-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:12px}
-.check-head b{font-weight:600}
-.check-head span{font-size:14px;color:var(--soft)}
-.check table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
-.check th{text-align:right;font-weight:500;font-size:13px;color:var(--soft);padding:8px 6px;border-bottom:1px solid var(--line)}
-.check th:first-child,.check td:first-child{text-align:left}
-.check td{text-align:right;padding:9px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
-.check td:first-child{white-space:normal}
-.ok{color:var(--ok);font-weight:600}
-.check-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
-.tally{display:flex;align-items:center;gap:10px;font-weight:600}
-.bar{display:inline-block;width:120px;height:8px;border-radius:4px;background:var(--ok);transform-origin:left;animation:fill 1.2s ease-out}
-@keyframes fill{from{transform:scaleX(.05)}to{transform:scaleX(1)}}
-@media (prefers-reduced-motion:reduce){.bar{animation:none}}
-.note{font-size:13px;color:var(--soft)}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:0;border-top:1px solid var(--line);margin-top:clamp(40px,5vw,64px)}
-.fig1{padding:22px 20px 4px 0}
-.fig1 b{display:block;font-family:Spectral,Georgia,serif;font-size:clamp(30px,3.4vw,40px);font-weight:600;line-height:1.1;color:var(--accent);white-space:nowrap}
-.fig1 span{display:block;font-size:15px;color:var(--soft);margin-top:6px;max-width:16em}
-.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:36px}
-.sec-head p{color:var(--soft);font-size:17px}
-.work{background:var(--band)}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.cards.one{grid-template-columns:minmax(0,1fr)}
-@media (min-width:900px){.cards.one .card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.cards.one .shot{aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line);display:flex;align-items:center}.cards.one .shot img{height:auto;object-fit:contain}}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.shot{background:#fff;border-bottom:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
-.shot img{width:100%;height:100%;object-fit:contain;object-position:center;padding:10px}
-.card-body{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}
-.kind{font-size:14px;color:var(--soft)}
-.q{font-size:17px}
-.finds{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.finds li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:12px;align-items:baseline;border-top:1px solid var(--line);padding-top:10px}
-.finds b{font-family:Spectral,Georgia,serif;font-size:22px;font-weight:600;color:var(--accent);white-space:nowrap}
-.finds span{font-size:15px;color:var(--soft)}
-.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
-.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
-.card-links{display:flex;gap:18px;flex-wrap:wrap;font-weight:500}
-.card-links a{padding:6px 0}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;position:relative}
-.step{border-top:3px solid var(--accent);padding-top:18px}
-.step h3{margin-bottom:10px}
-.step p{color:var(--soft)}
-.step .eg{margin-top:12px;font-size:15px;color:var(--ink)}
-.jobs{display:grid;gap:0}
-.job{display:grid;grid-template-columns:14em minmax(0,1fr);gap:28px;padding:28px 0;border-top:1px solid var(--line)}
-.job .when{color:var(--soft);font-size:15px;white-space:nowrap}
-.job h3{margin-bottom:4px}
-.job .org{color:var(--soft);margin-bottom:12px}
-.job ul{margin:0;padding-left:18px;display:grid;gap:6px}
-.creds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
-.cert{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
-.seal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:light-dark(#fff,#0d0e18);font-weight:600;font-size:13px}
-.seal.alt{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
-.cert b{display:block;font-weight:600}
-.cert span{color:var(--soft);font-size:15px}
-.skills{display:grid;gap:0}
-.skills div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
-.skills dt{font-weight:600}
-.skills dd{margin:0;color:var(--soft)}
-.contact{background:var(--accent);color:light-dark(#fff,#0d0e18)}
-.contact .wrap{display:grid;grid-template-columns:180px minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
-.me{width:180px;height:225px;object-fit:cover;border-radius:14px;border:3px solid light-dark(rgba(255,255,255,.35),rgba(13,14,24,.25))}
-@media (max-width:900px){.me{width:140px;height:175px}}
-.contact p{margin-top:14px;font-size:18px;opacity:.9}
-.contact-links{display:grid;gap:10px}
-.contact-links a{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:52px;padding:0 18px;border-radius:10px;background:light-dark(rgba(255,255,255,.12),rgba(13,14,24,.12));color:inherit;text-decoration:none;font-weight:500}
-.contact-links a span{opacity:.85;font-weight:400;overflow-wrap:anywhere;text-align:right}
-.contact-links a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
-footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media (max-width:900px){.hero,.sec-head,.creds,.contact .wrap{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:8px}}
-@media (max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.links a{padding:10px 8px;font-size:14px}.check{padding:16px 14px}.check table{font-size:14px}.check th,.check td{padding:8px 4px}.finds li{grid-template-columns:minmax(0,1fr);gap:2px}.skills div{grid-template-columns:minmax(0,1fr);gap:4px}.fig1{padding-right:0}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:56px 24px 40px}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
+h1,h2,h3,p,ul{margin:0}
+img{display:block;max-width:100%}
+.label{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:72px 0 0;padding-bottom:14px;border-bottom:1px solid var(--line)}
+
+/* intro */
+.intro{display:grid;grid-template-columns:132px minmax(0,1fr);gap:32px;align-items:start}
+.me{width:132px;height:132px;border-radius:50%;object-fit:cover;background:var(--soft)}
+h1{font-size:34px;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.role{color:var(--muted);margin-top:6px}
+.about{margin-top:22px;display:grid;gap:14px;max-width:38em}
+.links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-weight:500}
+
+/* projects */
+.project{display:grid;grid-template-columns:300px minmax(0,1fr);gap:32px;padding:34px 0;border-bottom:1px solid var(--line)}
+.shot{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;align-self:start}
+.shot img{width:100%;height:auto}
+.kind{font:13px/1.4 var(--mono);color:var(--muted)}
+.project h3{font-size:21px;font-weight:600;line-height:1.3;margin-top:8px}
+.project h3 a{color:var(--ink);text-decoration:none}
+.project h3 a:hover{color:var(--green)}
+.project p{margin-top:8px;color:var(--ink)}
+.facts{list-style:none;padding:0;margin-top:16px;display:grid;gap:8px}
+.facts li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:14px;font-size:15.5px;color:var(--muted)}
+.facts b{font:500 15.5px/1.6 var(--mono);color:var(--ink)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;margin-top:18px;font-size:15px}
+.tools{color:var(--muted)}
+
+/* experience */
+.job{display:grid;grid-template-columns:170px minmax(0,1fr);gap:28px;padding:28px 0;border-bottom:1px solid var(--line)}
+.when{font:13.5px/1.8 var(--mono);color:var(--muted);white-space:nowrap}
+.job h3{font-size:19px;font-weight:600}
+.org{color:var(--muted);margin-top:2px}
+.job ul{margin-top:12px;padding-left:18px;display:grid;gap:6px}
+.job li::marker{color:var(--muted)}
+.more{margin-top:18px;color:var(--muted);font-size:15.5px}
+
+/* certifications */
+.cert{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:28px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.cert b{font-weight:500}
+.cert span{color:var(--muted);font-size:15.5px}
+
+/* contact */
+.contact p{margin-top:22px;max-width:36em}
+.contact .links{margin-top:14px}
+footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+@media (max-width:760px){
+  .page{padding-top:36px}
+  .intro{grid-template-columns:minmax(0,1fr);gap:20px}
+  .me{width:104px;height:104px}
+  h1{font-size:29px}
+  .project{grid-template-columns:minmax(0,1fr);gap:18px}
+  .job,.cert{grid-template-columns:minmax(0,1fr);gap:4px}
+  .facts li{grid-template-columns:minmax(0,1fr);gap:0}
+  .label{margin-top:56px}
+}
 </style>
 </head>
 <body>
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#top">Maaz Bin Salman</a>
-    <div class="links">
-      <a href="#work">Work</a>
-      <a href="#approach">Approach</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </div>
-</nav>
+<main class="page">
 
-<header class="band" id="top">
-  <div class="wrap">
-    <div class="hero">
-      <div>
-        <h1>I build reporting people can trust.</h1>
-        <p class="lede"><strong>Senior Data Analyst &amp; Power BI Reporting Lead.</strong> 4+ years building SQL and Power BI reporting for US and UK organizations in wholesale, healthcare finance and healthcare quality reporting. Microsoft Certified: Fabric Analytics Engineer (DP-600) and Fabric Data Engineer (DP-700).</p>
-        <div class="cta">
-          <a class="btn main" href="#work">See the work</a>
-          <a class="btn" href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn</a>
-          <a class="btn" href="https://github.com/maazbinsalman">GitHub</a>
-        </div>
-      </div>
-      <figure class="check" aria-label="Example of an automated refresh check">
-        <div class="check-head"><b>Can we trust this number?</b><span>Check after every refresh</span></div>
-        <table>
-          <thead><tr><th>Measure</th><th>Source (SQL)</th><th>Power BI</th><th></th></tr></thead>
-          <tbody>
-            <tr><td>Net sales</td><td>4,812,306</td><td>4,812,306</td><td class="ok" aria-label="match">✓</td></tr>
-            <tr><td>Gross margin %</td><td>27.4%</td><td>27.4%</td><td class="ok" aria-label="match">✓</td></tr>
-            <tr><td>Units shipped</td><td>1,206,554</td><td>1,206,554</td><td class="ok" aria-label="match">✓</td></tr>
-            <tr><td>Open orders</td><td>3,918</td><td>3,918</td><td class="ok" aria-label="match">✓</td></tr>
-            <tr><td>Inventory value</td><td>9,340,117</td><td>9,340,117</td><td class="ok" aria-label="match">✓</td></tr>
-          </tbody>
-        </table>
-        <div class="check-foot">
-          <span class="tally"><span class="bar"></span>25 of 25 measures match</span>
-          <span class="note">Illustration with made-up values</span>
-        </div>
-      </figure>
+<header class="intro">
+  <img class="me" src="assets/maaz.jpg" alt="Maaz Bin Salman" width="132" height="132">
+  <div>
+    <h1>Maaz Bin Salman</h1>
+    <p class="role">Senior Data Analyst · Power BI and SQL · Lahore, working US hours</p>
+    <div class="about">
+      <p>I've spent the last four years building SQL and Power BI reporting for companies in the US and UK, in wholesale, healthcare finance and healthcare quality reporting. Most of that work comes down to one question: can we trust this number?</p>
+      <p>Below are a few projects I can share. Each one starts with a real business question and ends with a short recommendation for the people who have to decide.</p>
     </div>
-    <div class="figs">
-      <div class="fig1"><b>30–40 hrs</b><span>of manual reporting removed every week by one central model</span></div>
-      <div class="fig1"><b>150M+</b><span>sales records behind 100+ KPIs, refreshed daily</span></div>
-      <div class="fig1"><b>99.9%</b><span>match across 25+ KPIs after moving a model to Snowflake</span></div>
-      <div class="fig1"><b>£3.2M</b><span>gap found in a £14M+ healthcare claims reconciliation</span></div>
-    </div>
+    <nav class="links" aria-label="Contact links">
+      <a href="mailto:maaz.salman08@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn</a>
+      <a href="https://github.com/maazbinsalman">GitHub</a>
+      <a href="assets/Maaz_Bin_Salman_Resume.pdf">CV (PDF)</a>
+    </nav>
   </div>
 </header>
 
-<section class="band work" id="work">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Selected work</h2>
-      <p>Case studies built end to end: two take-home cases I did, with names and amounts changed, and two on real public data. Each uses Python and SQL for the analysis, DAX for Power BI, and a short memo for the people who decide.</p>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <div class="shot"><img src="assets/corbel-summary.png" alt="Corbel Group FY2025 summary: revenue 30.44 million dollars, delivery cost 24.30 million, gross margin 20.17 percent, contractor hours 8.58 percent" loading="lazy"></div>
-        <div class="card-body">
-          <span class="kind">Margin audit · my own case study, names and amounts changed</span>
-          <h3>Revenue up 16%. Gross profit down 35%.</h3>
-          <p class="q">A services group billed more than ever and made far less. I checked the data, found why margin fell, and wrote a one-page recommendation for the CEO.</p>
-          <ul class="finds">
-            <li><b>8.7%</b><span>Margin on Data &amp; Analytics; other service lines made 17&ndash;27%</span></li>
-            <li><b>$2.27M</b><span>Contractor cost missing from timesheets; real margin 12.7%, not 20.2%</span></li>
-            <li><b>$2.55M</b><span>Invoiced but not in the ledger, almost all in one business</span></li>
-          </ul>
-          <div class="tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>DAX</span><span>CEO memo</span></div>
-          <div class="card-links"><a href="https://github.com/maazbinsalman/corbel-margin-audit">View the code and report</a></div>
-        </div>
-      </article>
-      <article class="card">
-        <div class="shot"><img src="assets/alderleaf-overview.png" alt="Alderleaf Amazon overview: search share, ad spend by segment, terms to push and cut, and price against daily demand" loading="lazy"></div>
-        <div class="card-body">
-          <span class="kind">Amazon analytics · my own case study, names and amounts changed</span>
-          <h3>Seen as often in search. Chosen less.</h3>
-          <p class="q">A supplements brand's Amazon sales were slipping. I traced where shoppers drop off, tested whether the ads create sales, and priced the best seller.</p>
-          <ul class="finds">
-            <li><b>12.5&rarr;8.1%</b><span>Share of purchases, while share of impressions held steady</span></li>
-            <li><b>2.87x</b><span>Return on generic ads; brand-name ads mostly bought sales already won</span></li>
-            <li><b>+$900</b><span>A month from a $1 price rise on the best seller</span></li>
-          </ul>
-          <div class="tags"><span>Python</span><span>pandas</span><span>Power BI</span><span>Pricing model</span><span>Amazon Ads</span></div>
-          <div class="card-links"><a href="https://github.com/maazbinsalman/alderleaf-amazon-analysis">View the code and report</a></div>
-        </div>
-      </article>
-      <article class="card">
-        <div class="shot"><img src="assets/retail-revenue-bridge.png" alt="Customer revenue bridge: flat year-on-year sales hiding 2.12 million pounds of decline from existing customers, offset by new customers" loading="lazy"></div>
-        <div class="card-body">
-          <span class="kind">Customer retention · real public data, 1M transactions</span>
-          <h3>Sales held flat. Existing customers cut £2.1M.</h3>
-          <p class="q">A UK online retailer's flat year hid a slow fade in its best accounts. I traced it, then built and backtested an early warning for it.</p>
-          <ul class="finds">
-            <li><b>−38%</b><span>Orders from customers who cut back; order size fell only 7%</span></li>
-            <li><b>41% vs 19%</b><span>Flagged customers who then stopped buying, vs everyone else</span></li>
-            <li><b>£581K</b><span>Spent last year by the 169 high-value customers on today's call list</span></li>
-          </ul>
-          <div class="tags"><span>Python</span><span>SQL</span><span>Customer analytics</span><span>Backtesting</span><span>Power BI</span></div>
-          <div class="card-links"><a href="https://github.com/maazbinsalman/customer-retention-early-warning">View the code and report</a></div>
-        </div>
-      </article>
-      <article class="card">
-        <div class="shot"><img src="assets/usda-rule-failures.png" alt="Foods failing each validation rule, split into explained and unexplained: 197 of 13,225 foods fail, 26 look like real errors" loading="lazy"></div>
-        <div class="card-body">
-          <span class="kind">Data quality · real public data, USDA</span>
-          <h3>Can you trust USDA's calorie numbers?</h3>
-          <p class="q">I checked 13,225 foods against eight rules every food should pass, traced every failure, and tested how apps use the data.</p>
-          <ul class="finds">
-            <li><b>26 of 197</b><span>Rule failures with no known reason: likely real errors</span></li>
-            <li><b>1 in 9</b><span>Foods more than 10% off when calories are rebuilt with 4&#8209;9&#8209;4</span></li>
-            <li><b>35 vs 43</b><span>Calories for the same raw kale in two USDA databases</span></li>
-          </ul>
-          <div class="tags"><span>Python</span><span>SQL</span><span>Validation rules</span><span>Power BI</span></div>
-          <div class="card-links"><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">View the code and report</a></div>
-        </div>
-      </article>
-    </div>
+<h2 class="label" id="projects">Projects</h2>
+
+<article class="project">
+  <a class="shot" href="https://github.com/maazbinsalman/corbel-margin-audit"><img src="assets/corbel.jpg" alt="Corbel Group FY2025 report: revenue, delivery cost and margin by business" loading="lazy" width="1200" height="675"></a>
+  <div>
+    <div class="kind">Take-home case study · names and amounts changed</div>
+    <h3><a href="https://github.com/maazbinsalman/corbel-margin-audit">Revenue up 16%. Gross profit down 35%.</a></h3>
+    <p>A services group billed more than ever and made far less. I checked the data, found why margin fell, and wrote a one-page recommendation for the CEO.</p>
+    <ul class="facts">
+      <li><b>8.7%</b><span>Margin on Data &amp; Analytics, against 17–27% for every other service line</span></li>
+      <li><b>$2.27M</b><span>Contractor cost missing from timesheets; real margin 12.7%, not 20.2%</span></li>
+      <li><b>$2.55M</b><span>Invoiced but not in the ledger, almost all in one business</span></li>
+    </ul>
+    <div class="foot"><span class="tools">Python · SQL · Power BI · DAX</span><a href="https://github.com/maazbinsalman/corbel-margin-audit">Read the case study</a></div>
+  </div>
+</article>
+
+<article class="project">
+  <a class="shot" href="https://github.com/maazbinsalman/alderleaf-amazon-analysis"><img src="assets/alderleaf.jpg" alt="Alderleaf Amazon report: search share, ad spend by segment, and price against demand" loading="lazy" width="1200" height="675"></a>
+  <div>
+    <div class="kind">Take-home case study · names and amounts changed</div>
+    <h3><a href="https://github.com/maazbinsalman/alderleaf-amazon-analysis">Seen as often in search. Chosen less.</a></h3>
+    <p>A supplements brand's Amazon sales were slipping. I traced where shoppers drop off, tested whether the ads create sales, and priced the best seller.</p>
+    <ul class="facts">
+      <li><b>12.5→8.1%</b><span>Share of purchases, while share of impressions held steady</span></li>
+      <li><b>2.87x</b><span>Return on generic ads; brand-name ads mostly bought sales already won</span></li>
+      <li><b>+$900</b><span>A month from a $1 price rise on the best seller</span></li>
+    </ul>
+    <div class="foot"><span class="tools">Python · pandas · Power BI · pricing model</span><a href="https://github.com/maazbinsalman/alderleaf-amazon-analysis">Read the case study</a></div>
+  </div>
+</article>
+
+<article class="project">
+  <a class="shot" href="https://github.com/maazbinsalman/customer-retention-early-warning"><img src="assets/retail.jpg" alt="Customer revenue bridge: flat sales hiding a 2.1 million pound decline from existing customers" loading="lazy" width="1200" height="773"></a>
+  <div>
+    <div class="kind">Real public data · 1M transactions</div>
+    <h3><a href="https://github.com/maazbinsalman/customer-retention-early-warning">Sales held flat. Existing customers cut £2.1M.</a></h3>
+    <p>A UK online retailer's flat year hid a slow fade in its best accounts. I traced it, then built and backtested an early warning for it.</p>
+    <ul class="facts">
+      <li><b>−38%</b><span>Orders from customers who cut back; order size fell only 7%</span></li>
+      <li><b>41% vs 19%</b><span>Flagged customers who then stopped buying, vs everyone else</span></li>
+      <li><b>£581K</b><span>Spent last year by the 169 high-value customers on the call list</span></li>
+    </ul>
+    <div class="foot"><span class="tools">Python · SQL · Power BI</span><a href="https://github.com/maazbinsalman/customer-retention-early-warning">Read the case study</a></div>
+  </div>
+</article>
+
+<article class="project">
+  <a class="shot" href="https://github.com/maazbinsalman/usda-nutrition-data-audit"><img src="assets/usda.jpg" alt="Foods failing each validation rule: 197 of 13,225 foods fail, 26 look like real errors" loading="lazy" width="1200" height="427"></a>
+  <div>
+    <div class="kind">Real public data · USDA</div>
+    <h3><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">Can you trust USDA's calorie numbers?</a></h3>
+    <p>I checked 13,225 foods against eight rules every food should pass, traced every failure, and tested how apps use the data.</p>
+    <ul class="facts">
+      <li><b>26 of 197</b><span>Rule failures with no known reason: likely real errors</span></li>
+      <li><b>1 in 9</b><span>Foods more than 10% off when calories are rebuilt from protein, fat and carbs</span></li>
+      <li><b>35 vs 43</b><span>Calories for the same raw kale in two USDA databases</span></li>
+    </ul>
+    <div class="foot"><span class="tools">Python · SQL · validation rules</span><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">Read the case study</a></div>
+  </div>
+</article>
+
+<h2 class="label" id="experience">Experience</h2>
+
+<section class="job">
+  <div class="when">Jul 2025 – now</div>
+  <div>
+    <h3>Power BI Reporting Lead</h3>
+    <div class="org">Texas Wholesale · United States, remote</div>
+    <ul>
+      <li>Built the company's first central reporting model in SQL Server and Power BI, saving an estimated 30–40 hours of manual work a week.</li>
+      <li>Grew it to 100+ KPIs across 150M+ sales records, with a SQL and Python check after every refresh that compares the report with the source.</li>
+      <li>Moved the main report's 40+ queries to Snowflake with a 99.9% match across 25+ KPIs.</li>
+      <li>Automated compliance checks for about 4,900 customers, turning weeks of manual review into a 15-minute run.</li>
+    </ul>
   </div>
 </section>
 
-<section class="band" id="approach">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>How I work</h2>
-      <p>Most reporting problems are trust problems. I fix them in the same three steps every time.</p>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <h3>Define the number</h3>
-        <p>Agree what each KPI means with the people who use it, before writing any SQL.</p>
-        <p class="eg">Three people, one "last month's sales": one definition, written down.</p>
-      </div>
-      <div class="step">
-        <h3>Build one model</h3>
-        <p>Replace scattered exports and spreadsheets with one SQL and Power BI model everyone reads from.</p>
-        <p class="eg">Pages built around the questions leadership asks, not the tables that exist.</p>
-      </div>
-      <div class="step">
-        <h3>Prove it, every refresh</h3>
-        <p>Automated SQL and Python checks compare the report with the source and flag any difference.</p>
-        <p class="eg">Issues caught and fixed the same day, before anyone opens the dashboard.</p>
-      </div>
-    </div>
+<section class="job">
+  <div class="when">Oct 2024 – Jul 2025</div>
+  <div>
+    <h3>Senior Data Analyst</h3>
+    <div class="org">IT Roadway · United Kingdom, remote</div>
+    <ul>
+      <li>Built the group's reporting from scratch with the CEO and CTO: 10–12 Power BI dashboards fed by finance, HR and project tools.</li>
+      <li>Built a £14M+ claims reconciliation for 15 healthcare practices that surfaced a £3.2M gap, most of it later recovered.</li>
+    </ul>
   </div>
 </section>
 
-<section class="band work" id="experience">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Experience</h2>
-      <p>Remote for US and UK organizations since 2024, working US hours from Lahore.</p>
-    </div>
-    <div class="jobs">
-      <div class="job">
-        <div class="when">Jul 2025 – present</div>
-        <div>
-          <h3>Power BI Reporting Lead</h3>
-          <div class="org">Texas Wholesale · United States, remote</div>
-          <ul>
-            <li>Built the company's first central reporting model in SQL Server and Power BI, saving an estimated 30–40 hours of manual work a week.</li>
-            <li>Expanded it to 100+ KPIs across 150M+ sales records, refreshed daily in under 20 minutes and used by the CEO, CFO and category managers.</li>
-            <li>Added a SQL and Python check that compares 25 key measures with Power BI after every refresh.</li>
-            <li>Migrated the main report's 40+ queries to Snowflake with a 99.9% match across 25+ KPIs.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="job">
-        <div class="when">Oct 2024 – Jul 2025</div>
-        <div>
-          <h3>Senior Data Analyst</h3>
-          <div class="org">IT Roadway · United Kingdom, remote</div>
-          <ul>
-            <li>Built the group's reporting from scratch with the CEO and CTO: 10–12 Power BI dashboards fed by finance, HR and project tools.</li>
-            <li>Built a £14M+ claims reconciliation for 15 healthcare practices that surfaced a £3.2M gap, most of it later recovered.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="job">
-        <div class="when">Jul 2022 – Oct 2024</div>
-        <div>
-          <h3>Data Analytics Engineer</h3>
-          <div class="org">CureMD · Lahore, Pakistan · Associate Data Analytics Engineer until Jul 2023</div>
-          <ul>
-            <li>One of three founding members of the analytics team; grew active use of client reporting from fewer than 10 to 200+ medical practices.</li>
-            <li>Cut a nightly refresh across 10+ SQL Server environments from 6–8+ hours to 2–3 hours.</li>
-            <li>Owned annual quality reporting (MIPS, UDS, eCQM) for 250+ US practices.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
+<section class="job">
+  <div class="when">Jul 2022 – Oct 2024</div>
+  <div>
+    <h3>Data Analytics Engineer</h3>
+    <div class="org">CureMD · Lahore · Associate until Jul 2023</div>
+    <ul>
+      <li>One of three founding members of the analytics team; grew active use of client reporting from fewer than 10 to 200+ medical practices.</li>
+      <li>Cut a nightly refresh across 10+ SQL Server environments from 6–8+ hours to 2–3 hours.</li>
+      <li>Owned annual quality reporting (MIPS, UDS, eCQM) for 250+ US practices.</li>
+    </ul>
+  </div>
+</section>
+<p class="more">More detail is on <a href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn</a>.</p>
+
+<h2 class="label" id="certifications">Certifications and education</h2>
+
+<div class="cert"><div class="when">Oct 2026</div><div><b>Microsoft Certified: Fabric Data Engineer Associate</b> <span>· DP-700</span></div><a href="https://learn.microsoft.com/api/credentials/share/en-us/MaazBinSalman-0911/97752689579E5D40?sharingId=A942619F46F90467">Verify</a></div>
+<div class="cert"><div class="when">Feb 2026</div><div><b>Microsoft Certified: Fabric Analytics Engineer Associate</b> <span>· DP-600</span></div><a href="https://learn.microsoft.com/api/credentials/share/en-us/MaazBinSalman-0911/D4D45D4E620AC5B3?sharingId=A942619F46F90467">Verify</a></div>
+<div class="cert"><div class="when">&nbsp;</div><div><b>Google Advanced Data Analytics</b> <span>· Certificate</span></div><span></span></div>
+<div class="cert"><div class="when">&nbsp;</div><div><b>McKinsey Forward Program</b></div><span></span></div>
+<div class="cert"><div class="when">2018 – 2022</div><div><b>B.Sc. Electrical Engineering</b> <span>· GIKI, Pakistan</span></div><span></span></div>
+
+<section class="contact">
+  <h2 class="label" id="contact">Contact</h2>
+  <p>Email is the quickest way to reach me. I work US hours from Lahore, Pakistan.</p>
+  <div class="links">
+    <a href="mailto:maaz.salman08@gmail.com">maaz.salman08@gmail.com</a>
+    <a href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn</a>
+    <a href="https://github.com/maazbinsalman">GitHub</a>
+    <a href="tel:+923244196075">+92 324 4196075</a>
+    <a href="assets/Maaz_Bin_Salman_Resume.pdf">CV (PDF)</a>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap creds">
-    <div>
-      <h2 style="margin-bottom:20px">Certifications</h2>
-      <div class="cert"><div class="seal">DP-700</div><div><b>Fabric Data Engineer Associate</b><span>Microsoft · Oct 2026</span></div></div>
-      <div class="cert"><div class="seal">DP-600</div><div><b>Fabric Analytics Engineer Associate</b><span>Microsoft · Mar 2026</span></div></div>
-      <div class="cert"><div class="seal alt">G</div><div><b>Advanced Data Analytics</b><span>Google</span></div></div>
-      <div class="cert"><div class="seal alt">M</div><div><b>Forward Program</b><span>McKinsey</span></div></div>
-      <div class="cert"><div class="seal alt">BSc</div><div><b>Electrical Engineering</b><span>GIKI, 2018–2022</span></div></div>
-    </div>
-    <div>
-      <h2 style="margin-bottom:20px">Tools</h2>
-      <dl class="skills">
-        <div><dt>BI</dt><dd>Power BI, DAX, Power Query, data modelling, row-level security, paginated reports</dd></div>
-        <div><dt>Data</dt><dd>SQL Server (stored procedures, window functions, query tuning), Snowflake, Microsoft Fabric</dd></div>
-        <div><dt>Automation</dt><dd>Python (pandas, SQLAlchemy), scheduled checks, SFTP feeds, Excel</dd></div>
-        <div><dt>Domains</dt><dd>Wholesale and inventory, financial reconciliation, healthcare quality reporting</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
+<footer>
+  <span>Maaz Bin Salman</span>
+  <span>Case studies use public data, or take-home cases with names and amounts changed. No employer data is shown.</span>
+</footer>
 
-<section class="band contact" id="contact">
-  <div class="wrap">
-    <img class="me" src="assets/maaz.jpg" alt="Portrait of Maaz Bin Salman" width="560" height="700">
-    <div>
-      <h2>Let's talk about reporting, Power BI or data quality.</h2>
-      <p>Email is the quickest way to reach me. I work US hours from Lahore.</p>
-    </div>
-    <div class="contact-links">
-      <a href="mailto:maaz.salman08@gmail.com">Email <span>maaz.salman08@gmail.com</span></a>
-      <a href="tel:+923244196075">Phone <span>+92 324 4196075</span></a>
-      <a href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn <span>in/maazbinsalman</span></a>
-      <a href="https://github.com/maazbinsalman">GitHub <span>maazbinsalman</span></a>
-    </div>
-  </div>
-</section>
-
-<footer><div class="wrap"><span>Maaz Bin Salman · Lahore, Pakistan</span><span>Case studies use public data or take-home cases with names and amounts changed. No employer or client data is shown.</span></div></footer>
+</main>
 </body>
 </html>

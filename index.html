@@ -181,9 +181,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="sec-head">
       <h2>Selected work</h2>
-      <p>Case studies built end to end on data I can share, two on real public data and two on synthetic data: Python and SQL for the analysis, DAX for Power BI, and a short memo for the people who decide.</p>
+      <p>Case studies built end to end: one I did as a take-home case, with names and amounts changed; two on real public data; one on synthetic data. Each uses Python and SQL for the analysis, DAX for Power BI, and a short memo for the people who decide.</p>
     </div>
     <div class="cards">
+      <article class="card">
+        <div class="shot"><img src="assets/corbel-summary.png" alt="Corbel Group FY2025 summary: revenue 30.44 million dollars, delivery cost 24.30 million, gross margin 20.17 percent, contractor hours 8.58 percent" loading="lazy"></div>
+        <div class="card-body">
+          <span class="kind">Margin audit · my own case study, names and amounts changed</span>
+          <h3>Revenue up 16%. Gross profit down 35%.</h3>
+          <p class="q">A services group billed more than ever and made far less. I checked the data, found why margin fell, and wrote a one-page recommendation for the CEO.</p>
+          <ul class="finds">
+            <li><b>8.7%</b><span>Margin on Data &amp; Analytics; other service lines made 17&ndash;27%</span></li>
+            <li><b>$2.27M</b><span>Contractor cost missing from timesheets; real margin 12.7%, not 20.2%</span></li>
+            <li><b>$2.55M</b><span>Invoiced but not in the ledger, almost all in one business</span></li>
+          </ul>
+          <div class="tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>DAX</span><span>CEO memo</span></div>
+          <div class="card-links"><a href="https://github.com/maazbinsalman/corbel-margin-audit">View the code and report</a></div>
+        </div>
+      </article>
       <article class="card">
         <div class="shot"><img src="assets/retail-revenue-bridge.png" alt="Customer revenue bridge: flat year-on-year sales hiding 2.12 million pounds of decline from existing customers, offset by new customers" loading="lazy"></div>
         <div class="card-body">
@@ -212,21 +227,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           </ul>
           <div class="tags"><span>Python</span><span>SQL</span><span>Validation rules</span><span>Power BI</span></div>
           <div class="card-links"><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">View the code and report</a></div>
-        </div>
-      </article>
-      <article class="card">
-        <div class="shot"><img src="assets/ridgeway-margin-bridge.png" alt="Gross profit bridge from 2024 to 2025: revenue growth of 4.7 million dollars outweighed by 3.5 million of payroll and 3.2 million of subcontractor increases" loading="lazy"></div>
-        <div class="card-body">
-          <span class="kind">Margin audit · fictional company, synthetic data</span>
-          <h3>Revenue up 13%. Margin down 10 points.</h3>
-          <p class="q">An engineering consultancy grew in 2025, and its project reports said margin was rising. Costed properly, it fell from 42% to 32%. I found out why.</p>
-          <ul class="finds">
-            <li><b>73→62%</b><span>Utilization, after hiring ran ahead of the work</span></li>
-            <li><b>$4.6M</b><span>Paid to an agency while staff had 128,000 unbilled hours</span></li>
-            <li><b>55 of 77</b><span>Advisory and Environmental fixed-fee jobs over budget</span></li>
-          </ul>
-          <div class="tags"><span>Python</span><span>pandas</span><span>SQL</span><span>Power BI</span><span>DAX</span></div>
-          <div class="card-links"><a href="https://github.com/maazbinsalman/services-margin-audit">View the code and report</a></div>
         </div>
       </article>
       <article class="card">

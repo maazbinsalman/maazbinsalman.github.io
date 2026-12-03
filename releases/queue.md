@@ -4,10 +4,9 @@ One project goes live each week, oldest "ready" entry first. The scheduled weekl
 
 For each entry:
 - `status:` is `waiting` while the project is still being built, `ready` when it can go live, and `released YYYY-MM-DD` after it's been published.
-- `image:` is a file in `releases/assets/`, copied to `assets/` on release.
-- `card:` is the HTML added as the first card under "Selected work" on the site.
+- `image:` is a JPG screenshot about 1200px wide in `releases/assets/`, copied to `assets/` on release.
+- `card:` is an `<article class="project">` block, in the same format as the existing ones in index.html. It goes right after the two take-home case studies.
 - `profile_row:` is the row added at the top of the "Case studies" table in the profile README.
-- `intro:` (optional) replaces the paragraph under "Selected work".
 - `profile_note:` (optional) replaces the paragraph under the profile's case study table.
 - `linkedin:` is a draft post for Maaz to edit and post himself.
 

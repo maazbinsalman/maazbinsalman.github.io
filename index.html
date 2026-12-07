@@ -187,6 +187,22 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
 </article>
 
 <article class="project">
+  <a class="shot" href="https://github.com/maazbinsalman/order-fill-rate"><img src="assets/fillrate.jpg" alt="Sales not shipped by likely cause: most came from items nobody had reordered" loading="lazy" width="1200" height="480"></a>
+  <div>
+    <div class="kind">Operations · made-up distributor, 118,000 order lines</div>
+    <h3><a href="https://github.com/maazbinsalman/order-fill-rate">Orders not filled in full: what it costs, and who should fix it</a></h3>
+    <p>A daily report that ranks unfilled order lines by the sales they cost, names a likely cause and an owner for each item, and tracks repeat offenders.</p>
+    <ul class="facts">
+      <li><b>$1.01M</b><span>Sales not shipped over 120 days, 4.5% of everything ordered</span></li>
+      <li><b>36%</b><span>Of it from items nobody had reordered, the cheapest problem to fix</span></li>
+      <li><b>50 items</b><span>5% of those that came up short, causing 54% of the sales lost</span></li>
+    </ul>
+    <p class="rec"><b>Recommended:</b> fix reorder settings on the items with no open order first, block or substitute discontinued items, and review the 50 repeat offenders weekly instead of chasing every item every day.</p>
+    <div class="foot"><span class="tools">SQL · Python · Excel · email automation</span><a href="https://github.com/maazbinsalman/order-fill-rate">Read the case study on GitHub</a></div>
+  </div>
+</article>
+
+<article class="project">
   <a class="shot" href="https://github.com/maazbinsalman/customer-retention-early-warning"><img src="assets/retail.jpg" alt="Customer revenue bridge: flat sales hiding a 2.1 million pound decline from existing customers" loading="lazy" width="1200" height="773"></a>
   <div>
     <div class="kind">Real public data · 1M transactions</div>
@@ -199,22 +215,6 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
     </ul>
     <p class="rec"><b>Recommended:</b> Give account managers a weekly list of slowing high-value customers, and prove the calls work by contacting a random half first.</p>
     <div class="foot"><span class="tools">Python · SQL · Power BI</span><a href="https://github.com/maazbinsalman/customer-retention-early-warning">Read the case study on GitHub</a></div>
-  </div>
-</article>
-
-<article class="project">
-  <a class="shot" href="https://github.com/maazbinsalman/usda-nutrition-data-audit"><img src="assets/usda.jpg" alt="Foods failing each validation rule: 197 of 13,225 foods fail, 26 look like real errors" loading="lazy" width="1200" height="427"></a>
-  <div>
-    <div class="kind">Real public data · USDA</div>
-    <h3><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">Can you trust USDA's calorie numbers?</a></h3>
-    <p>I checked 13,225 foods against eight rules every food should pass, traced every failure, and tested how apps use the data.</p>
-    <ul class="facts">
-      <li><b>26 of 197</b><span>Rule failures with no known reason: likely real errors</span></li>
-      <li><b>1 in 9</b><span>Foods more than 10% off when calories are rebuilt from protein, fat and carbs</span></li>
-      <li><b>35 vs 43</b><span>Calories for the same raw kale in two USDA databases</span></li>
-    </ul>
-    <p class="rec"><b>Recommended:</b> Use USDA's listed calories rather than rebuilding them, never mix databases for one food, and run the eight checks on every data load.</p>
-    <div class="foot"><span class="tools">Python · SQL · validation rules</span><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">Read the case study on GitHub</a></div>
   </div>
 </article>
 

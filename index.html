@@ -134,7 +134,7 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
   <div><b>£3.2M</b><span>gap found in a £14M+ healthcare claims reconciliation</span></div>
   <div><b>15 min</b><span>to check 4,900 customers' compliance, down from weeks by hand</span></div>
 </section>
-<p class="toolline"><span>Tools</span>Power BI · DAX · Power Query · SQL Server · Snowflake · Microsoft Fabric · Python (pandas)</p>
+<p class="toolline"><span>Tools</span>Power BI · DAX · Power Query · SQL Server · Snowflake · Microsoft Fabric · Python (pandas) · SFTP</p>
 
 <h2 class="label" id="projects">Projects</h2>
 
@@ -199,6 +199,22 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
     </ul>
     <p class="rec"><b>Recommended:</b> fix reorder settings on the items with no open order first, block or substitute discontinued items, and review the 50 repeat offenders weekly instead of chasing every item every day.</p>
     <div class="foot"><span class="tools">SQL · Python · Excel · email automation</span><a href="https://github.com/maazbinsalman/order-fill-rate">Read the case study on GitHub</a></div>
+  </div>
+</article>
+
+<article class="project">
+  <a class="shot" href="https://github.com/maazbinsalman/partner-data-feed"><img src="assets/partnerfeed.jpg" alt="Over 90 days the reliable feed delivered every day; the basic script missed 24" loading="lazy" width="1200" height="366"></a>
+  <div>
+    <div class="kind">Data engineering · made-up data, 90-day test</div>
+    <h3><a href="https://github.com/maazbinsalman/partner-data-feed">A daily partner data feed that arrives every day</a></h3>
+    <p>What it takes to make a simple "query, save, upload" feed reliable, tested side by side with a basic script over 90 days of late loads, glitches and dropped connections.</p>
+    <ul class="facts">
+      <li><b>71% → 100%</b><span>Days delivered: basic script vs the reliable feed, same source and connection</span></li>
+      <li><b>0</b><span>Wrong files sent; glitched loads were held back and sent once corrected</span></li>
+      <li><b>6</b><span>Alerts in 90 days, each one needing a person</span></li>
+    </ul>
+    <p class="rec"><b>How:</b> run hourly but deliver once, catch up missed days from a ledger, check every file against the partner contract, upload under a temporary name and verify, and alert once per problem.</p>
+    <div class="foot"><span class="tools">Python · SQL · SFTP · data validation</span><a href="https://github.com/maazbinsalman/partner-data-feed">Read the case study on GitHub</a></div>
   </div>
 </article>
 

@@ -71,6 +71,13 @@ h1{font-size:34px;font-weight:600;letter-spacing:-.01em;line-height:1.15}
 .contact .links{margin-top:14px}
 footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
+.wins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:44px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wins b{display:block;font:500 22px/1.2 var(--mono);color:var(--green)}
+.wins span{display:block;font-size:14.5px;line-height:1.5;color:var(--muted);margin-top:6px}
+.toolline{margin-top:16px;font-size:15px;color:var(--muted)}
+.toolline span{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-right:12px}
+.rec{margin-top:16px!important;padding:12px 14px;background:var(--soft);border-radius:6px;font-size:15.5px}
+.rec b{font-weight:600}
 @media (max-width:760px){
   .page{padding-top:36px}
   .intro{grid-template-columns:minmax(0,1fr);gap:20px}
@@ -80,6 +87,23 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
   .job,.cert{grid-template-columns:minmax(0,1fr);gap:4px}
   .facts li{grid-template-columns:minmax(0,1fr);gap:0}
   .label{margin-top:56px}
+  .wins{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+}
+@media print{
+  @page{size:letter;margin:14mm 14mm}
+  html,body{background:var(--paper);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:12.5px}
+  .page{max-width:none;padding:0}
+  .intro{grid-template-columns:96px minmax(0,1fr);gap:22px}.me{width:96px;height:96px}
+  h1{font-size:26px}
+  .project{grid-template-columns:240px minmax(0,1fr);gap:22px;padding:20px 0;break-inside:avoid}
+  .facts li{grid-template-columns:7.5em minmax(0,1fr);font-size:12px}.facts b{font-size:12px}
+  .job,.cert{grid-template-columns:140px minmax(0,1fr);break-inside:avoid}
+  .cert{grid-template-columns:140px minmax(0,1fr) auto}
+  .wins{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}.wins b{font-size:17px}.wins span{font-size:11.5px}
+  .label{margin-top:28px;break-after:avoid}
+  .contact .links a[href^="http"]::after,.contact .links a[href^="mailto"]::after{content:""}
+  .more,.links .cv{display:none}
 }
 </style>
 </head>
@@ -90,10 +114,10 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
   <img class="me" src="assets/maaz.jpg" alt="Maaz Bin Salman" width="132" height="132">
   <div>
     <h1>Maaz Bin Salman</h1>
-    <p class="role">Senior Data Analyst · Power BI and SQL · Lahore, working US hours</p>
+    <p class="role">Senior Data Analyst and Power BI Reporting Lead · Lahore, Pakistan</p>
     <div class="about">
       <p>I've spent the last four years building SQL and Power BI reporting for companies in the US and UK, in wholesale, healthcare finance and healthcare quality reporting. Most of that work comes down to one question: can we trust this number?</p>
-      <p>Below are a few projects I can share. Each one starts with a real business question and ends with a short recommendation for the people who have to decide.</p>
+      <p>Below are a few results from my jobs, then some projects I can share. Each project starts with a real business question and ends with a recommendation for the people who have to decide.</p>
     </div>
     <nav class="links" aria-label="Contact links">
       <a href="mailto:maaz.salman08@gmail.com">Email</a>
@@ -104,12 +128,20 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
   </div>
 </header>
 
+<section class="wins" aria-label="Results from my jobs">
+  <div><b>30–40 hrs</b><span>of manual reporting removed every week by one central Power BI model</span></div>
+  <div><b>99.9%</b><span>match across 25+ KPIs after moving the main report to Snowflake</span></div>
+  <div><b>£3.2M</b><span>gap found in a £14M+ healthcare claims reconciliation</span></div>
+  <div><b>15 min</b><span>to check 4,900 customers' compliance, down from weeks by hand</span></div>
+</section>
+<p class="toolline"><span>Tools</span>Power BI · DAX · Power Query · SQL Server · Snowflake · Microsoft Fabric · Python (pandas)</p>
+
 <h2 class="label" id="projects">Projects</h2>
 
 <article class="project">
   <a class="shot" href="https://github.com/maazbinsalman/corbel-margin-audit"><img src="assets/corbel.jpg" alt="Corbel Group FY2025 report: revenue, delivery cost and margin by business" loading="lazy" width="1200" height="675"></a>
   <div>
-    <div class="kind">Take-home case study · names and amounts changed</div>
+    <div class="kind">Case study · company details anonymised</div>
     <h3><a href="https://github.com/maazbinsalman/corbel-margin-audit">Revenue up 16%. Gross profit down 35%.</a></h3>
     <p>A services group billed more than ever and made far less. I checked the data, found why margin fell, and wrote a one-page recommendation for the CEO.</p>
     <ul class="facts">
@@ -117,14 +149,15 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
       <li><b>$2.27M</b><span>Contractor cost missing from timesheets; real margin 12.7%, not 20.2%</span></li>
       <li><b>$2.55M</b><span>Invoiced but not in the ledger, almost all in one business</span></li>
     </ul>
-    <div class="foot"><span class="tools">Python · SQL · Power BI · DAX</span><a href="https://github.com/maazbinsalman/corbel-margin-audit">Read the case study</a></div>
+    <p class="rec"><b>Recommended:</b> Cap contractor hours at 5% of delivery, set a 15% minimum margin on Data &amp; Analytics bids and rebalance Advisory staffing: about $2.3–3.0M of gross profit back within six months.</p>
+    <div class="foot"><span class="tools">Python · SQL · Power BI · DAX</span><a href="https://github.com/maazbinsalman/corbel-margin-audit">Read the case study on GitHub</a></div>
   </div>
 </article>
 
 <article class="project">
   <a class="shot" href="https://github.com/maazbinsalman/alderleaf-amazon-analysis"><img src="assets/alderleaf.jpg" alt="Alderleaf Amazon report: search share, ad spend by segment, and price against demand" loading="lazy" width="1200" height="675"></a>
   <div>
-    <div class="kind">Take-home case study · names and amounts changed</div>
+    <div class="kind">Case study · company details anonymised</div>
     <h3><a href="https://github.com/maazbinsalman/alderleaf-amazon-analysis">Seen as often in search. Chosen less.</a></h3>
     <p>A supplements brand's Amazon sales were slipping. I traced where shoppers drop off, tested whether the ads create sales, and priced the best seller.</p>
     <ul class="facts">
@@ -132,7 +165,8 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
       <li><b>2.87x</b><span>Return on generic ads; brand-name ads mostly bought sales already won</span></li>
       <li><b>+$900</b><span>A month from a $1 price rise on the best seller</span></li>
     </ul>
-    <div class="foot"><span class="tools">Python · pandas · Power BI · pricing model</span><a href="https://github.com/maazbinsalman/alderleaf-amazon-analysis">Read the case study</a></div>
+    <p class="rec"><b>Recommended:</b> Fix the best seller's listing before buying more traffic, stop ads on search terms that never sell, and test $20.99 for two weeks with a clear rollback.</p>
+    <div class="foot"><span class="tools">Python · pandas · Power BI · pricing model</span><a href="https://github.com/maazbinsalman/alderleaf-amazon-analysis">Read the case study on GitHub</a></div>
   </div>
 </article>
 
@@ -147,7 +181,8 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
       <li><b>41% vs 19%</b><span>Flagged customers who then stopped buying, vs everyone else</span></li>
       <li><b>£581K</b><span>Spent last year by the 169 high-value customers on the call list</span></li>
     </ul>
-    <div class="foot"><span class="tools">Python · SQL · Power BI</span><a href="https://github.com/maazbinsalman/customer-retention-early-warning">Read the case study</a></div>
+    <p class="rec"><b>Recommended:</b> Give account managers a weekly list of slowing high-value customers, and prove the calls work by contacting a random half first.</p>
+    <div class="foot"><span class="tools">Python · SQL · Power BI</span><a href="https://github.com/maazbinsalman/customer-retention-early-warning">Read the case study on GitHub</a></div>
   </div>
 </article>
 
@@ -162,7 +197,8 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
       <li><b>1 in 9</b><span>Foods more than 10% off when calories are rebuilt from protein, fat and carbs</span></li>
       <li><b>35 vs 43</b><span>Calories for the same raw kale in two USDA databases</span></li>
     </ul>
-    <div class="foot"><span class="tools">Python · SQL · validation rules</span><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">Read the case study</a></div>
+    <p class="rec"><b>Recommended:</b> Use USDA's listed calories rather than rebuilding them, never mix databases for one food, and run the eight checks on every data load.</p>
+    <div class="foot"><span class="tools">Python · SQL · validation rules</span><a href="https://github.com/maazbinsalman/usda-nutrition-data-audit">Read the case study on GitHub</a></div>
   </div>
 </article>
 
@@ -212,8 +248,7 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
 
 <div class="cert"><div class="when">Oct 2026</div><div><b>Microsoft Certified: Fabric Data Engineer Associate</b> <span>· DP-700</span></div><a href="https://learn.microsoft.com/api/credentials/share/en-us/MaazBinSalman-0911/97752689579E5D40?sharingId=A942619F46F90467">Verify</a></div>
 <div class="cert"><div class="when">Feb 2026</div><div><b>Microsoft Certified: Fabric Analytics Engineer Associate</b> <span>· DP-600</span></div><a href="https://learn.microsoft.com/api/credentials/share/en-us/MaazBinSalman-0911/D4D45D4E620AC5B3?sharingId=A942619F46F90467">Verify</a></div>
-<div class="cert"><div class="when">&nbsp;</div><div><b>Google Advanced Data Analytics</b> <span>· Certificate</span></div><span></span></div>
-<div class="cert"><div class="when">&nbsp;</div><div><b>McKinsey Forward Program</b></div><span></span></div>
+<div class="cert"><div class="when">Also</div><div><b>Google Advanced Data Analytics</b> <span>· Certificate</span> &nbsp;·&nbsp; <b>McKinsey Forward Program</b></div><span></span></div>
 <div class="cert"><div class="when">2018 – 2022</div><div><b>B.Sc. Electrical Engineering</b> <span>· GIKI, Pakistan</span></div><span></span></div>
 
 <section class="contact">
@@ -229,7 +264,7 @@ footer{margin-top:72px;padding-top:18px;border-top:1px solid var(--line);font-si
 </section>
 
 <footer>
-  <span>Maaz Bin Salman</span>
+  <span>Maaz Bin Salman · maazbinsalman.github.io · Last updated December 2026</span>
   <span>Case studies use public data, or take-home cases with names and amounts changed. No employer data is shown.</span>
 </footer>
 

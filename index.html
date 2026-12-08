@@ -38,7 +38,7 @@ a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3px}
 mark{background:linear-gradient(transparent 12%,var(--mark) 12%,var(--mark) 88%,transparent 88%);color:inherit;padding:0 .12em}
 
-.page{max-width:760px;margin:0 auto;padding:64px 24px 48px}
+.page{max-width:800px;margin:0 auto;padding:64px 24px 48px}
 section{margin-top:88px}
 h2{font:700 30px/1.15 var(--sans);color:var(--ink);letter-spacing:-.015em}
 .lede{margin-top:12px;color:var(--quiet);max-width:34em}
@@ -68,6 +68,8 @@ h1{font:700 22px/1.2 var(--sans);color:var(--ink)}
 .step summary:hover b{color:var(--link)}
 .example{margin:0 0 18px;padding:16px 20px;background:var(--wash);border-radius:8px;font-size:17.5px}
 
+.more-link{font:500 15px/1 var(--sans);white-space:nowrap;margin-left:4px}
+.story:target summary h3{color:var(--link)}
 .steps-hint{margin-top:14px;font:400 15px/1.4 var(--sans);color:var(--quiet);padding-left:64px}
 
 /* stories */
@@ -79,7 +81,7 @@ h1{font:700 22px/1.2 var(--sans);color:var(--ink)}
 .story[open] summary::after{content:"–"}
 .story h3{font:600 23px/1.25 var(--sans);color:var(--ink);letter-spacing:-.01em}
 .story summary:hover h3{color:var(--link)}
-.story .gist{margin-top:6px;color:var(--quiet)}
+.story .gist{display:block;margin-top:6px;color:var(--quiet)}
 .story .tag{display:inline-block;margin:10px 6px 0 0;font:500 14px/1 var(--sans);color:var(--quiet);background:var(--wash);border-radius:20px;padding:6px 11px}
 .story .body{padding:0 0 28px;display:grid;gap:14px;max-width:36em}
 .story .body h4{font:600 16px/1.3 var(--sans);color:var(--ink);margin:6px 0 -8px}
@@ -90,7 +92,7 @@ h1{font:700 22px/1.2 var(--sans);color:var(--ink)}
 
 /* projects */
 .projects{margin-top:34px;display:grid;gap:44px}
-.project{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;align-items:start}
+.project{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;align-items:start}
 .shot{display:block;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff}
 .project h3{font:600 21px/1.3 var(--sans);color:var(--ink)}
 .project h3 a{color:inherit;text-decoration:none}
@@ -161,44 +163,44 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
     <a href="#projects">Projects</a>
     <a href="mailto:maaz.salman08@gmail.com">Email</a>
     <a href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn</a>
+    <a href="https://github.com/maazbinsalman">GitHub</a>
     <a href="assets/Maaz_Bin_Salman_Resume.pdf">CV (PDF)</a>
   </nav>
 </header>
 
 <section id="how">
   <h2>How I work</h2>
-  <p class="lede">Most of my work follows the same seven steps. Open any of them to see where it happened.</p>
+  <p class="lede">Most of my work follows the same seven steps. Open any of them to see where it actually happened.</p>
   <ol class="steps">
     <li class="step"><details>
       <summary><b>Understand the need</b><span>Before touching data, I find out what decision someone is trying to make.</span></summary>
-      <div class="example">I was asked to survey every team about which of 400+ reports they use. Asking would take weeks and give me opinions. The real question was which reports anyone opens, and the system could answer that itself.</div>
+      <div class="example">I was asked to survey every team about which of 400+ reports they use. Asking would take weeks and give me opinions. The real question was which reports anyone opens, and the system could answer that itself. <a class="more-link" href="#story-audit">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Find the data</b><span>The answer usually already exists somewhere. Often where nobody thought to look.</span></summary>
-      <div class="example">The full list of reports was stored as XML inside the menu settings, and a forgotten table recorded the last time each person opened each one. Put together, they answered the question in a day.</div>
+      <div class="example">The full list of reports was stored as XML inside the menu settings, and a forgotten table recorded the last time each person opened each one. Put together, they answered the question in a day. <a class="more-link" href="#story-audit">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Connect the dots</b><span>Sales, purchasing, stock, customers and finance have to agree before anyone can rely on them.</span></summary>
-      <div class="example">Teams used to export reports and stitch them together in Excel, and the numbers rarely matched. With a colleague, I built those connections into one model, so every team now starts from the same figures.</div>
+      <div class="example">Teams used to export reports and stitch them together in Excel, and the numbers rarely matched. With a colleague, I built those connections into one model, so every team now starts from the same figures. <a class="more-link" href="#story-model">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Build the solution</b><span>The simplest thing that answers the question properly. The care goes into logic people never see.</span></summary>
-      <div class="example">In a reorder report, an item that was out of stock for two weeks looks like a slow seller, so buyers order too little of exactly the items that just ran out. The report works out sales rate from the days the item could actually be sold.</div>
+      <div class="example">In a reorder report, an item that was out of stock for two weeks looks like a slow seller, so buyers order too little of exactly the items that just ran out. The report works out sales rate from the days the item could actually be sold. <a class="more-link" href="#story-reorder">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Share it where people already are</b><span>A report nobody opens has no impact, so I deliver it in the format people already use.</span></summary>
-      <div class="example">Customers who never used the online portal kept phoning to ask what was in stock. So I built a short personal PDF for each of them, made from their own order history, to go out every month.</div>
+      <div class="example">Customers who never used the online portal kept phoning to ask what was in stock. So I built a short personal PDF for each of them, made from their own order history, to go out every month. <a class="more-link" href="#story-update">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Verify it</b><span>Before anyone relies on a number, I check it against the source.</span></summary>
-      <div class="example">After every refresh, a script compares the report with the source system and explains any difference. When the main report moved to Snowflake, 25+ KPIs matched the old system to <mark>99.9%</mark>.</div>
+      <div class="example">After every refresh, a script compares the report with the source system and explains any difference. When the main report moved to Snowflake, 25+ KPIs matched the old system to 99.9%. <a class="more-link" href="#story-model">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Validate the impact</b><span>After launch I check whether it changed anything. If it didn't, I fix it or retire it.</span></summary>
-      <div class="example">In my retention project, before handing a sales team a list of customers likely to leave, I tested it on past data: <mark>41%</mark> of flagged customers stopped buying, against 19% of everyone else. That's what makes a team take a list seriously.</div>
+      <div class="example">In my retention project, before handing a sales team a list of customers likely to leave, I tested it on past data: 41% of flagged customers stopped buying, against 19% of everyone else. That's what makes a team take a list seriously. <a class="more-link" href="https://github.com/maazbinsalman/customer-retention-early-warning">See the project</a></div>
     </details></li>
   </ol>
-  <p class="steps-hint">Click a step to open it.</p>
 </section>
 
 <section id="work">
@@ -207,10 +209,10 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
   <button class="toggle-all" type="button" data-target=".stories">Open all stories</button>
   <div class="stories">
 
-    <details class="story">
+    <details class="story" id="story-model">
       <summary>
         <h3>From Excel exports to one reporting model</h3>
-        <p class="gist">Every team built its own numbers by hand. Now they share one model, and <mark>30–40 hours</mark> of manual reporting a week are gone.</p>
+        <span class="gist">Every team built its own numbers by hand. Now they share one model, and <mark>30–40 hours</mark> of manual reporting a week are gone.</span>
         <span class="tag">Wholesale distribution</span> <span class="tag">SQL Server, Power BI, Snowflake</span>
       </summary>
       <div class="body">
@@ -232,10 +234,21 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       </div>
     </details>
 
-    <details class="story">
+    <details class="story" id="story-claims">
+      <summary>
+        <h3>A £3.2M gap in healthcare claims</h3>
+        <span class="gist">A reconciliation of £14M+ of claims across 15 practices surfaced a gap nobody had seen. Most of it was later recovered.</span>
+        <span class="tag">Healthcare finance</span> <span class="tag">SQL, Power BI</span>
+      </summary>
+      <div class="body">
+        <p>At a UK healthcare group, I built the reporting from scratch with the CEO and CTO: 10–12 Power BI dashboards fed by finance, HR and project tools. The most valuable piece was a reconciliation of £14M+ of claims for 15 healthcare practices. It surfaced a £3.2M gap, and most of that money was later recovered.</p>
+      </div>
+    </details>
+
+    <details class="story" id="story-audit">
       <summary>
         <h3>Which of our reports does anyone actually use?</h3>
-        <p class="gist">I was asked to survey every team. I answered it from the database in a day instead: only about <mark>a quarter</mark> were in regular use.</p>
+        <span class="gist">I was asked to survey every team. I answered it from the database in a day instead: only about <mark>a quarter</mark> were in regular use.</span>
         <span class="tag">Report migration</span> <span class="tag">SQL</span>
       </summary>
       <div class="body">
@@ -250,26 +263,10 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       </div>
     </details>
 
-
-    <details class="story">
-      <summary>
-        <h3>Twenty reports, no handover</h3>
-        <p class="gist">I inherited them with nothing written down. I documented every one and automated more than half. One of them now saves about <mark>2.5 hours a day</mark>.</p>
-        <span class="tag">Reporting operations</span> <span class="tag">Python, SQL</span>
-      </summary>
-      <div class="body">
-        <h4>The problem</h4>
-        <p>When I took over reporting, 20+ recurring reports came with no handover. Nobody could say exactly where each number came from, or which reports still mattered.</p>
-        <h4>What I did</h4>
-        <p>I documented each report first: who uses it, what it answers, where the data comes from. Then I automated the ones that were manual and repetitive, starting with the biggest time sinks. A recurring excess-inventory report for finance went from 10–12 hours of work to under one.</p>
-        <p class="mine">Documenting before automating is on purpose. If you automate a report you don't understand, you just get the wrong number faster.</p>
-      </div>
-    </details>
-
-    <details class="story">
+    <details class="story" id="story-reorder">
       <summary>
         <h3>A reorder report buyers can rely on</h3>
-        <p class="gist">The old report was slow and kept freezing. The new one refreshes <mark>8 times a day</mark> and doesn't mistake an empty shelf for a slow seller.</p>
+        <span class="gist">The old report was slow and kept freezing. The new one refreshes <mark>8 times a day</mark> and doesn't mistake an empty shelf for a slow seller.</span>
         <span class="tag">Purchasing</span> <span class="tag">Power BI, DAX</span>
       </summary>
       <div class="body">
@@ -283,10 +280,25 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       </div>
     </details>
 
-    <details class="story">
+    <details class="story" id="story-handover">
+      <summary>
+        <h3>Twenty reports, no handover</h3>
+        <span class="gist">I inherited them with nothing written down. I documented every one and automated more than half. One of them now saves about <mark>2.5 hours a day</mark>.</span>
+        <span class="tag">Reporting operations</span> <span class="tag">Python, SQL</span>
+      </summary>
+      <div class="body">
+        <h4>The problem</h4>
+        <p>When I took over reporting, 20+ recurring reports came with no handover. Nobody could say exactly where each number came from, or which reports still mattered.</p>
+        <h4>What I did</h4>
+        <p>I documented each report first: who uses it, what it answers, where the data comes from. Then I automated the ones that were manual and repetitive, starting with the biggest time sinks. A recurring excess-inventory report for finance went from 10–12 hours of work to under one.</p>
+        <p class="mine">Documenting before automating is on purpose. If you automate a report you don't understand, you just get the wrong number faster.</p>
+      </div>
+    </details>
+
+    <details class="story" id="story-update">
       <summary>
         <h3>A personal monthly update for every customer</h3>
-        <p class="gist">Customers who don't order online kept phoning to ask what was in stock. I built a short monthly PDF for each of them, made from their own orders.</p>
+        <span class="gist">Customers who don't order online kept phoning to ask what was in stock. I built a short monthly PDF for each of them, made from their own orders.</span>
         <span class="tag">Customer communication</span> <span class="tag">Paginated report</span>
       </summary>
       <div class="body">
@@ -299,21 +311,10 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       </div>
     </details>
 
-    <details class="story">
-      <summary>
-        <h3>A £3.2M gap in healthcare claims</h3>
-        <p class="gist">A reconciliation of £14M+ of claims across 15 practices surfaced a gap nobody had seen. Most of it was later recovered.</p>
-        <span class="tag">Healthcare finance</span> <span class="tag">SQL, Power BI</span>
-      </summary>
-      <div class="body">
-        <p>At a UK healthcare group, I built the reporting from scratch with the CEO and CTO: 10–12 Power BI dashboards fed by finance, HR and project tools. The most valuable piece was a reconciliation of £14M+ of claims for 15 healthcare practices. It surfaced a £3.2M gap, and most of that money was later recovered.</p>
-      </div>
-    </details>
-
-    <details class="story">
+    <details class="story" id="story-refresh">
       <summary>
         <h3>A nightly refresh cut from 6–8 hours to 2–3</h3>
-        <p class="gist">The overnight refresh behind our client reporting ran across 10+ SQL Server environments and often failed. I brought it from 6–8+ hours to 2–3.</p>
+        <span class="gist">The overnight refresh behind our client reporting ran across 10+ SQL Server environments and often failed. I brought it from 6–8+ hours to 2–3.</span>
         <span class="tag">Healthcare reporting</span> <span class="tag">SQL Server</span>
       </summary>
       <div class="body">
@@ -333,7 +334,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       <a class="shot" href="https://github.com/maazbinsalman/corbel-margin-audit"><img src="assets/corbel.jpg" alt="Revenue, delivery cost and margin by business line" loading="lazy" width="1200" height="675"></a>
       <div>
         <h3><a href="https://github.com/maazbinsalman/corbel-margin-audit">Revenue up 16%. Gross profit down 35%.</a></h3>
-        <p>A services group billed more than ever and earned far less. The cause was one business line running at <mark>8.7%</mark> margin and $2.27M of contractor cost missing from timesheets. I ended with a one-page plan for the CEO.</p>
+        <p>A services group billed more than ever and earned far less. The cause was one business line running at 8.7% margin and $2.27M of contractor cost missing from timesheets. I ended with a one-page plan for the CEO.</p>
         <p class="src">An interview case, with names changed. Built with Python, SQL, Power BI.</p>
       </div>
     </article>
@@ -342,7 +343,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       <a class="shot" href="https://github.com/maazbinsalman/alderleaf-amazon-analysis"><img src="assets/alderleaf.jpg" alt="Search share, ad spend and price against demand" loading="lazy" width="1200" height="675"></a>
       <div>
         <h3><a href="https://github.com/maazbinsalman/alderleaf-amazon-analysis">Seen as often in search. Chosen less.</a></h3>
-        <p>A supplements brand on Amazon kept its visibility but lost buyers: share of purchases fell from 12.5% to 8.1%. Brand-name ads mostly paid for sales already won. A $1 price rise on the best seller was worth about <mark>$900 a month</mark>.</p>
+        <p>A supplements brand on Amazon kept its visibility but lost buyers: share of purchases fell from 12.5% to 8.1%. Brand-name ads mostly paid for sales already won. A $1 price rise on the best seller was worth about $900 a month.</p>
         <p class="src">An interview case, with names changed. Built with Python, Power BI.</p>
       </div>
     </article>
@@ -351,7 +352,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       <a class="shot" href="https://github.com/maazbinsalman/report-trust-check"><img src="assets/trustcheck.jpg" alt="Seven checks, each difference explained" loading="lazy" width="1200" height="615"></a>
       <div>
         <h3><a href="https://github.com/maazbinsalman/report-trust-check">Can we trust this number?</a></h3>
-        <p>A check that runs after every refresh, compares the report with its source, and explains each difference instead of just flagging it. In the demo, a <mark>$300K</mark> gap traces back to four causes, one of them 1,943 order lines loaded twice.</p>
+        <p>A check that runs after every refresh, compares the report with its source, and explains each difference instead of just flagging it. In the demo, a $300K gap traces back to four causes, one of them 1,943 order lines loaded twice.</p>
         <p class="src">Made-up data. Built with Python, SQL.</p>
       </div>
     </article>
@@ -360,7 +361,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       <a class="shot" href="https://github.com/maazbinsalman/order-fill-rate"><img src="assets/fillrate.jpg" alt="Sales not shipped, by likely cause" loading="lazy" width="1200" height="480"></a>
       <div>
         <h3><a href="https://github.com/maazbinsalman/order-fill-rate">Orders not filled in full: what it costs, and who fixes it</a></h3>
-        <p>A daily report that ranks unfilled order lines by the sales they cost and names an owner for each. 50 items caused more than half the loss, and <mark>36%</mark> came from items nobody had reordered, the cheapest problem to fix.</p>
+        <p>A daily report that ranks unfilled order lines by the sales they cost and names an owner for each. 50 items caused more than half the loss, and 36% came from items nobody had reordered, the cheapest problem to fix.</p>
         <p class="src">Made-up distributor. Built with SQL, Python.</p>
       </div>
     </article>
@@ -369,7 +370,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       <a class="shot" href="https://github.com/maazbinsalman/partner-data-feed"><img src="assets/partnerfeed.jpg" alt="90 days: reliable feed against a basic script" loading="lazy" width="1200" height="366"></a>
       <div>
         <h3><a href="https://github.com/maazbinsalman/partner-data-feed">A daily partner feed that arrives every day</a></h3>
-        <p>What it takes to make "query, save, upload" reliable. Over 90 days of late loads and dropped connections, a basic script delivered on 71% of days. This one delivered on <mark>every day</mark> and never sent a wrong file.</p>
+        <p>What it takes to make "query, save, upload" reliable. Over 90 days of late loads and dropped connections, a basic script delivered on 71% of days. This one delivered on every day and never sent a wrong file.</p>
         <p class="src">Made-up data. Built with Python, SQL, SFTP.</p>
       </div>
     </article>
@@ -378,7 +379,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       <a class="shot" href="https://github.com/maazbinsalman/customer-retention-early-warning"><img src="assets/retail.jpg" alt="Flat sales hiding a decline from existing customers" loading="lazy" width="1200" height="773"></a>
       <div>
         <h3><a href="https://github.com/maazbinsalman/customer-retention-early-warning">Sales held flat. Existing customers cut £2.1M.</a></h3>
-        <p>A UK online retailer's flat year hid a slow fade in its best accounts. I traced it, then built and backtested an early warning: flagged customers stopped buying at <mark>41%</mark> against 19% for everyone else.</p>
+        <p>A UK online retailer's flat year hid a slow fade in its best accounts. I traced it, then built and backtested an early warning: flagged customers stopped buying at 41% against 19% for everyone else.</p>
         <p class="src">Real public data, 1M transactions. Built with Python, SQL, Power BI.</p>
       </div>
     </article>
@@ -408,7 +409,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
 
 <section id="contact" class="contact">
   <h2>Get in touch</h2>
-  <p>If you have a question your data should be able to answer, I'd like to hear about it. Email is the quickest way to reach me.</p>
+  <p>Happy to talk about anything on this page, or go through a project in more detail. Email is the quickest way to reach me.</p>
   <nav class="nav" aria-label="Contact">
     <a href="mailto:maaz.salman08@gmail.com">maaz.salman08@gmail.com</a>
     <a href="tel:+923244196075">+92 324 4196075</a>
@@ -433,6 +434,8 @@ document.querySelectorAll('.toggle-all').forEach(function(btn){
     btn.textContent=open?'Close all stories':'Open all stories';
   });
 });
+function openFromHash(){var t=location.hash&&document.querySelector(location.hash);if(t&&t.tagName==='DETAILS'){t.open=true;t.scrollIntoView({block:'start'})}}
+window.addEventListener('hashchange',openFromHash);openFromHash();
 window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true})});
 </script>
 </body>

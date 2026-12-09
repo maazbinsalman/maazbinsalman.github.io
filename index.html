@@ -156,7 +156,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
   <div class="intro">
     <p>For over four years I've built reporting for companies in the US and UK, in wholesale distribution, healthcare finance and healthcare quality reporting. Mostly SQL and Power BI, with Snowflake and Python where they help.</p>
     <p>I don't build a report unless it changes a decision, saves someone time or catches a mistake. So I start with the decision, and I only call the work done once I've checked it changed something.</p>
-    <p>A few results: <mark>30–40 hours</mark> of manual reporting removed every week, a <mark>£3.2M</mark> gap found in healthcare claims, and a platform move where 25+ KPIs matched to <mark>99.9%</mark>.</p>
+    <p>A few results: <mark>30–40 hours</mark> of manual reporting removed every week, a <mark>£3.2M</mark> gap found in healthcare claims, and a move to Snowflake with 25+ KPIs each matching the old system to <mark>99.9%</mark> or better.</p>
   </div>
   <nav class="nav" aria-label="Contact links">
     <a href="#work">What I've delivered</a>
@@ -194,7 +194,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
     </details></li>
     <li class="step"><details>
       <summary><b>Verify it</b><span>Before anyone relies on a number, I check it against the source.</span></summary>
-      <div class="example">Before automating a daily shortage report, I rebuilt a finished manual copy from the raw data until it matched line for line. Only then did I build the real thing. When our main report later moved to Snowflake, 25+ KPIs matched the old system to 99.9%. <a class="more-link" href="#story-shortship">Read the story</a></div>
+      <div class="example">Before automating a daily shortage report, I rebuilt a finished manual copy from the raw data until it matched line for line. Only then did I build the real thing. After every refresh of our main report, an automated check compares its KPIs with the database and flags any that differ. <a class="more-link" href="#story-shortship">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Validate the impact</b><span>After launch I check whether it changed anything. If it didn't, I fix it or retire it.</span></summary>
@@ -229,7 +229,8 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
           <li>delivery cost per customer, and what changing delivery frequency would save</li>
         </ul>
         <h4>The hard part</h4>
-        <p>Getting numbers to match what people had trusted for years, and keeping a large model fast. When we moved the main report's 40+ queries to Snowflake, I checked 25+ KPIs side by side until they matched to 99.9%.</p>
+        <p>Getting numbers to match what people had trusted for years, and keeping a large model fast. When we moved the main report's 40+ queries to Snowflake, I compared 25+ KPIs side by side until each agreed with the old system to 99.9% or better.</p>
+        <p>The checking didn't stop at launch. After every refresh, an automated check compares each KPI in the published report with the same figure calculated straight from the database, and flags any that differ beyond rounding.</p>
         <p>Later, 49 of those queries had to point at a different database. Instead of editing them one by one, I saved the model as a Power BI Project, changed only the database name in the files that connect to Snowflake, and checked that every edit could be reversed to the original exactly.</p>
         <p class="mine">Built with a colleague. My part: the database connection, the data model, publishing and scheduled refreshes, and a share of the measures.</p>
       </div>
@@ -436,7 +437,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
   <div class="rows">
     <div class="row"><div class="when">Jul 2025 – now</div><div><b>Power BI Reporting Lead</b><span class="org">Texas Wholesale, United States (remote)</span><p>Central reporting model with 100+ KPIs over 150M+ sales records, moved to Snowflake. Compliance checks for about 4,900 customers, from weeks by hand to a 15-minute run. Weekly manufacturer submissions on time for 52+ weeks in a row. Mentoring junior team members.</p></div></div>
     <div class="row"><div class="when">Oct 2024 – Jul 2025</div><div><b>Senior Data Analyst</b><span class="org">IT Roadway, United Kingdom (remote)</span><p>Group reporting built from scratch with the CEO and CTO: 10–12 Power BI dashboards over finance, HR and project tools, and a claims reconciliation for 15 healthcare practices.</p></div></div>
-    <div class="row"><div class="when">Jul 2022 – Oct 2024</div><div><b>Data Analytics Engineer</b><span class="org">CureMD, Lahore (Associate until Jul 2023)</span><p>One of three founding members of the analytics team. Client reporting for 200+ practices, annual quality reporting for 250+, seven new quality measures, and 200+ client tickets resolved.</p></div></div>
+    <div class="row"><div class="when">Jul 2022 – Oct 2024</div><div><b>Software Engineer (Data Analytics)</b><span class="org">CureMD, Lahore (Associate Software Engineer until Jul 2023)</span><p>One of three founding members of the analytics team. Client reporting for 200+ practices, annual quality reporting for 250+, seven new quality measures, and 200+ client tickets resolved.</p></div></div>
   </div>
   <p class="tools">I work in Power BI (DAX, Power Query, paginated reports), SQL Server, Snowflake, Microsoft Fabric and Python (pandas). More detail is on <a href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn</a>.</p>
 </section>

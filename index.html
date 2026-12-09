@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maaz Bin Salman, senior data analyst</title>
-<meta name="description" content="Maaz Bin Salman, senior data analyst in Lahore working US hours. I help businesses make decisions with data they can trust: SQL, Power BI, Snowflake and Python.">
-<meta property="og:title" content="Maaz Bin Salman, senior data analyst">
+<title>Maaz Bin Salman, Senior Data Analyst</title>
+<meta name="description" content="Maaz Bin Salman, Senior Data Analyst and Power BI Reporting Lead in Lahore, working remotely on US hours. I help businesses make decisions with data they can trust.">
+<meta property="og:title" content="Maaz Bin Salman, Senior Data Analyst">
 <meta property="og:description" content="How I work, what I've delivered, and projects you can open.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maazbinsalman.github.io/">
@@ -154,7 +154,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
   </div>
   <p class="claim">I help businesses make decisions with data they can trust.</p>
   <div class="intro">
-    <p>For four years I've built reporting for companies in the US and UK, in wholesale distribution, healthcare billing and healthcare quality. Mostly SQL and Power BI, with Snowflake and Python where they help.</p>
+    <p>For over four years I've built reporting for companies in the US and UK, in wholesale distribution, healthcare finance and healthcare quality reporting. Mostly SQL and Power BI, with Snowflake and Python where they help.</p>
     <p>I don't build a report unless it changes a decision, saves someone time or catches a mistake. So I start with the decision, and I only call the work done once I've checked it changed something.</p>
     <p>A few results: <mark>30–40 hours</mark> of manual reporting removed every week, a <mark>£3.2M</mark> gap found in healthcare claims, and a platform move where 25+ KPIs matched to <mark>99.9%</mark>.</p>
   </div>
@@ -174,11 +174,11 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
   <ol class="steps">
     <li class="step"><details>
       <summary><b>Understand the need</b><span>Before touching data, I find out what decision someone is trying to make.</span></summary>
-      <div class="example">I was asked to survey every team about which of 400+ reports they use. Asking would take weeks and give me opinions. The real question was which reports anyone opens, and the system could answer that itself. <a class="more-link" href="#story-audit">Read the story</a></div>
+      <div class="example">A nightly refresh across 10+ servers kept failing, and the obvious fix was faster queries. The better question was which of 200+ data sources clients actually used each day. Only a few dozen, so only those needed refreshing every night. <a class="more-link" href="#story-refresh">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Find the data</b><span>The answer usually already exists somewhere. Often where nobody thought to look.</span></summary>
-      <div class="example">The full list of reports was stored as XML inside the menu settings, and a forgotten table recorded the last time each person opened each one. Put together, they answered the question in a day. <a class="more-link" href="#story-audit">Read the story</a></div>
+      <div class="example">I was asked to survey every team about which reports they use. Instead I found the full list stored as XML inside the menu settings, and a forgotten table recording the last time each person opened each one. Together they answered the question in a day. <a class="more-link" href="#story-audit">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Connect the dots</b><span>Sales, purchasing, stock, customers and finance have to agree before anyone can rely on them.</span></summary>
@@ -186,7 +186,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
     </details></li>
     <li class="step"><details>
       <summary><b>Build the solution</b><span>The simplest thing that answers the question properly. The care goes into logic people never see.</span></summary>
-      <div class="example">In a reorder report, an item that was out of stock for two weeks looks like a slow seller, so buyers order too little of exactly the items that just ran out. The report works out sales rate from the days the item could actually be sold. <a class="more-link" href="#story-reorder">Read the story</a></div>
+      <div class="example">In a reorder report, an item that was out of stock for two weeks looks like a slow seller, so buyers order too little of exactly the items that just ran out. The report works out the sales rate only from days the item could actually be sold. <a class="more-link" href="#story-reorder">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Share it where people already are</b><span>A report nobody opens has no impact, so I deliver it in the format people already use.</span></summary>
@@ -194,7 +194,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
     </details></li>
     <li class="step"><details>
       <summary><b>Verify it</b><span>Before anyone relies on a number, I check it against the source.</span></summary>
-      <div class="example">After every refresh, a script compares the report with the source system and explains any difference. When the main report moved to Snowflake, 25+ KPIs matched the old system to 99.9%. <a class="more-link" href="#story-model">Read the story</a></div>
+      <div class="example">Before automating a daily shortage report, I rebuilt a finished manual copy from the raw data until it matched line for line. Only then did I build the real thing. When our main report later moved to Snowflake, 25+ KPIs matched the old system to 99.9%. <a class="more-link" href="#story-shortship">Read the story</a></div>
     </details></li>
     <li class="step"><details>
       <summary><b>Validate the impact</b><span>After launch I check whether it changed anything. If it didn't, I fix it or retire it.</span></summary>
@@ -205,7 +205,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
 
 <section id="work">
   <h2>What I've delivered</h2>
-  <p class="lede">Stories from my jobs, in my own words. Customers, systems and figures that aren't mine to share are left out.</p>
+  <p class="lede">Stories from my jobs, in my own words. Company names, customers, systems and figures that aren't mine to share are left out.</p>
   <button class="toggle-all" type="button" data-target=".stories">Open all stories</button>
   <div class="stories">
 
@@ -230,7 +230,43 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
         </ul>
         <h4>The hard part</h4>
         <p>Getting numbers to match what people had trusted for years, and keeping a large model fast. When we moved the main report's 40+ queries to Snowflake, I checked 25+ KPIs side by side until they matched to 99.9%.</p>
+        <p>Later, 49 of those queries had to point at a different database. Instead of editing them one by one, I saved the model as a Power BI Project, changed only the database name in the files that connect to Snowflake, and checked that every edit could be reversed to the original exactly.</p>
         <p class="mine">Built with a colleague. My part: the database connection, the data model, publishing and scheduled refreshes, and a share of the measures.</p>
+      </div>
+    </details>
+
+    <details class="story" id="story-refresh">
+      <summary>
+        <h3>A nightly refresh that never finished</h3>
+        <span class="gist">Instead of making everything faster, I refreshed only what clients used every day. The nightly run dropped from <mark>6–8+ hours to 2–3</mark>.</span>
+        <span class="tag">Healthcare software</span> <span class="tag">SQL Server, iZenda</span>
+      </summary>
+      <div class="body">
+        <h4>The problem</h4>
+        <p>Our client reporting ran on iZenda, with 5,000+ reports and 200+ data sources across 10+ SQL Server environments. Every night the refresh started on each server and often didn't finish, taking 6–8+ hours. Clients opened reports to stale data, logged tickets every day, and mostly stopped using the reporting.</p>
+        <h4>What I did</h4>
+        <p>I looked at what clients actually used. Of the 200+ data sources, only a few dozen were opened daily or weekly. The rest were used monthly, quarterly or yearly. So I proposed refreshing by usage: the daily ones every night, everything else at the weekend. Then I tuned the queries, views and jobs behind the ones that mattered most.</p>
+        <h4>What changed</h4>
+        <p>The nightly refresh dropped to 2–3 hours, and every report a client used was up to date by morning. Tickets fell from 2–3 a day to 1–2 a week. Active use of the reporting grew from fewer than 10 practices to 200+.</p>
+        <p class="mine">A team effort. My part: proposing the approach and designing how it would work, optimizing the queries, views and jobs, and keeping the teams involved informed.</p>
+      </div>
+    </details>
+
+    <details class="story" id="story-shortship">
+      <summary>
+        <h3>Automating a report an earlier attempt gave up on</h3>
+        <span class="gist">Two warehouses built a shortage report by hand every morning. The sales side now arrives by email every morning, and the part an earlier attempt gave up on is proven.</span>
+        <span class="tag">Warehouse operations</span> <span class="tag">SQL Server, Snowflake, Python</span>
+      </summary>
+      <div class="body">
+        <h4>The problem</h4>
+        <p>Every morning, two warehouses built a report of what had been ordered the day before but not fully shipped. Someone exported from the warehouse system, built pivots, and looked up each item in the ERP one at a time: stock, status, open purchase orders. On a busy day that was 120+ items, by hand.</p>
+        <p>An earlier attempt to automate it had stopped, because the ERP overwrites how much was requested on a transfer once it ships. Without that number, you can't calculate a shortage.</p>
+        <h4>What I did</h4>
+        <p>Before building anything, I rebuilt a finished manual report from its raw data until it matched line for line. That proved the rules were understood. The ERP covered sales, so I automated that side for both warehouses. For transfers, I searched 195 undocumented warehouse tables for facts I already knew to be true, such as one item on one transfer with 48 requested and 24 shipped, until I found where the requested quantity lived.</p>
+        <p>Review rounds with the warehouse lead caught what the data alone couldn't: cancelled orders showing up, a new order-number prefix, cases counted against pieces. Each was fixed and checked again.</p>
+        <h4>What changed</h4>
+        <p>Both warehouses' sales reports now arrive by email every morning, approved by the business, so the team starts with floor checks instead of lookups. The transfer side went from "not possible" to proven against real days, and is waiting on database access.</p>
       </div>
     </details>
 
@@ -241,7 +277,8 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
         <span class="tag">Healthcare finance</span> <span class="tag">SQL, Power BI</span>
       </summary>
       <div class="body">
-        <p>At a UK healthcare group, I built the reporting from scratch with the CEO and CTO: 10–12 Power BI dashboards fed by finance, HR and project tools. The most valuable piece was a reconciliation of £14M+ of claims for 15 healthcare practices. It surfaced a £3.2M gap, and most of that money was later recovered.</p>
+        <p>At a UK healthcare group, I built the reporting from scratch with the CEO and CTO: 10–12 Power BI dashboards fed by finance, HR and project tools, updating as teams entered data.</p>
+        <p>The most valuable piece was a reconciliation of £14M+ of claims for 15 practices. It surfaced a £3.2M gap, and most of that money was later recovered. Practice managers also got their first practice-level view of collections, which supported receivables collection reaching 97%.</p>
       </div>
     </details>
 
@@ -263,10 +300,28 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
       </div>
     </details>
 
+    <details class="story" id="story-cert">
+      <summary>
+        <h3>Certifying quality measures after the expert left</h3>
+        <span class="gist">Three new clinical quality measures were due for certification within the quarter, and the person who knew the system had gone. They passed on the first attempt.</span>
+        <span class="tag">Healthcare software</span> <span class="tag">SQL, QRDA</span>
+      </summary>
+      <div class="body">
+        <h4>The problem</h4>
+        <p>The person who knew our clinical quality measure reporting best had just left, and certification for three new measures was due within the quarter. Every client would have to report those measures the following year, so missing it wasn't an option.</p>
+        <h4>What I did</h4>
+        <p>I knew the reports from the front end only. I didn't know how the data was exported as QRDA files, or how it was validated. So I learned it: how the export worked, how the system built each measure, and where the SQL, the stored procedures and the existing reports had to agree.</p>
+        <p>Then I built the three measures from their specifications, tested them case by case against the expected results, and presented them in a live demo for US health IT certification.</p>
+        <h4>What changed</h4>
+        <p>All three passed on the first attempt. I went on to build seven new measures in all, and owned annual quality reporting (MIPS, UDS, eCQM) for 250+ US practices.</p>
+        <p class="mine">Business analysis, development, testing and presenting in one project, on a system I'd only seen from the outside a few months earlier.</p>
+      </div>
+    </details>
+
     <details class="story" id="story-reorder">
       <summary>
         <h3>A reorder report buyers can rely on</h3>
-        <span class="gist">The old report was slow and kept freezing. The new one refreshes <mark>8 times a day</mark> and doesn't mistake an empty shelf for a slow seller.</span>
+        <span class="gist">The old report was slow and kept freezing. The new one refreshes 8 times a day and doesn't mistake an empty shelf for a slow seller.</span>
         <span class="tag">Purchasing</span> <span class="tag">Power BI, DAX</span>
       </summary>
       <div class="body">
@@ -307,18 +362,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
         <h4>What I built</h4>
         <p>One report definition that produces a personal PDF for each customer from their last 12 months of orders: products they buy that are unavailable, products coming back with dates, products being discontinued with stock left and a suggested alternative, and new products of the kinds they already buy.</p>
         <h4>The hard part</h4>
-        <p>It was my first paginated report, and most of the work was in the rules, refined over many rounds with the people who asked for it. Each product appears once. Freight and promotion lines never show. New products are filtered to what that customer actually orders, so the update stays short enough to actually read.</p>
-      </div>
-    </details>
-
-    <details class="story" id="story-refresh">
-      <summary>
-        <h3>A nightly refresh cut from 6–8 hours to 2–3</h3>
-        <span class="gist">The overnight refresh behind our client reporting ran across 10+ SQL Server environments and often failed. I brought it from 6–8+ hours to 2–3.</span>
-        <span class="tag">Healthcare reporting</span> <span class="tag">SQL Server</span>
-      </summary>
-      <div class="body">
-        <p>I was one of three founding members of the analytics team at a US healthcare software company. Our client reporting refreshed overnight across 10+ SQL Server environments. The job took 6–8 hours or more and often failed. I redesigned it and brought it down to 2–3 hours. The nightly job used to fail often. Over two years, active use of the reporting grew from fewer than 10 practices to 200+. I also owned annual quality reporting (MIPS, UDS, eCQM) for 250+ US practices, tuning the SQL until every report ran (about half failed before), and cut incoming issues from 2–3 a day to 1–2 a week.</p>
+        <p>It was my first paginated report, and most of the work was in the rules, refined over many rounds with the people who asked for it. Each product appears once. Freight and promotion lines never show. New products are filtered to what that customer actually orders, so the update stays short enough to read.</p>
       </div>
     </details>
 
@@ -391,8 +435,8 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
   <h2>Experience</h2>
   <div class="rows">
     <div class="row"><div class="when">Jul 2025 – now</div><div><b>Power BI Reporting Lead</b><span class="org">Texas Wholesale, United States (remote)</span><p>Central reporting model with 100+ KPIs over 150M+ sales records, moved to Snowflake. Compliance checks for about 4,900 customers, from weeks by hand to a 15-minute run. Weekly manufacturer submissions on time for 52+ weeks in a row. Mentoring junior team members.</p></div></div>
-    <div class="row"><div class="when">Oct 2024 – Jul 2025</div><div><b>Senior Data Analyst</b><span class="org">IT Roadway, United Kingdom (remote)</span><p>Group reporting built from scratch with the CEO and CTO, connecting finance, HR and project tools into 10–12 Power BI dashboards. A claims reconciliation for 15 healthcare practices. Practice managers got their first practice-level view of collections, which supported receivables collection reaching 97%.</p></div></div>
-    <div class="row"><div class="when">Jul 2022 – Oct 2024</div><div><b>Data Analytics Engineer</b><span class="org">CureMD, Lahore. Associate until July 2023.</span><p>One of three founding members of the analytics team. Client reporting for 200+ practices, annual quality reporting for 250+, and 200+ client tickets resolved.</p></div></div>
+    <div class="row"><div class="when">Oct 2024 – Jul 2025</div><div><b>Senior Data Analyst</b><span class="org">IT Roadway, United Kingdom (remote)</span><p>Group reporting built from scratch with the CEO and CTO: 10–12 Power BI dashboards over finance, HR and project tools, and a claims reconciliation for 15 healthcare practices.</p></div></div>
+    <div class="row"><div class="when">Jul 2022 – Oct 2024</div><div><b>Data Analytics Engineer</b><span class="org">CureMD, Lahore (Associate until Jul 2023)</span><p>One of three founding members of the analytics team. Client reporting for 200+ practices, annual quality reporting for 250+, seven new quality measures, and 200+ client tickets resolved.</p></div></div>
   </div>
   <p class="tools">I work in Power BI (DAX, Power Query, paginated reports), SQL Server, Snowflake, Microsoft Fabric and Python (pandas). More detail is on <a href="https://www.linkedin.com/in/maazbinsalman/">LinkedIn</a>.</p>
 </section>
@@ -420,7 +464,7 @@ footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--rule);font:40
 </section>
 
 <footer>
-  <p>The work stories describe what I did and leave out customers, vendors, systems and business figures that belong to my employers. Projects use public data, made-up data, or interview cases with names and amounts changed. Last updated December 2026.</p>
+  <p>The work stories describe what I did and leave out company names, customers, internal systems and business figures. Projects use public data, made-up data, or interview cases with names and amounts changed. Last updated December 2026.</p>
 </footer>
 
 </main>
